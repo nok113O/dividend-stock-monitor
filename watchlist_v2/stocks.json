@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 15:26",
+  "generated_at": "2026-11-29 15:01",
   "stocks": [
     {
       "code": "8306",
@@ -36276,7 +36276,7 @@
             "judge": "×"
           },
           "配当利回り": {
-            "value": 3.090727816550349,
+            "value": 3.290129611166501,
             "criterion": "3%以上",
             "judge": "○"
           },
@@ -36293,75 +36293,78 @@
         }
       },
       "step2": {
-        "overall": "要確認",
+        "overall": "×",
         "rows": {
           "EPS10期赤字なし": {
-            "judge": "要確認",
-            "detail": "2期分"
+            "judge": "○",
+            "detail": "赤字 0期"
           },
           "今期EPSが9期前の2倍以上": {
-            "judge": "要確認",
-            "detail": "2期分"
+            "judge": "×",
+            "detail": "1.77倍"
           },
           "BPS10期連続増加": {
-            "judge": "要確認",
-            "detail": "2期分"
+            "judge": "×",
+            "detail": "減少・欠損 6回"
           },
           "10期で減配2回未満": {
-            "judge": "要確認",
-            "detail": "2期分"
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
           },
           "10期で無配なし": {
-            "judge": "要確認",
-            "detail": "2期分"
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
           }
         },
-        "periods_available": 2,
+        "periods_available": 10,
         "special_dividend_notes": []
       },
       "step3": {
-        "eps_sum": null,
-        "latest_bps": null,
-        "target_price": null
+        "eps_sum": 937.71,
+        "latest_bps": 2586.63,
+        "target_price": 3524.34
       },
-      "forecast_dividend": 93.0,
-      "dividend_yield_pct": 3.090727816550349,
-      "dividend_override_note": null,
+      "forecast_dividend": 99.0,
+      "dividend_yield_pct": 3.290129611166501,
+      "dividend_override_note": "銀行業(ゆうちょ銀行)。EDINET DB get_financials の2017-2026年3月期は全期間splitAdjustmentFactor=1.0(無分割)のためadjusted値=実績値そのまま。10期実績でBPSは複数回減少(2018・2019・2020・2022・2023・2025年3月期)しており「BPS10期連続増加」は不合格。配当は減配なく2024年3月期以降は増配基調(50→50→50→50→50→50→50→51→58→74円)。2027年3月期の会社予想配当は99円(2026-11-13開示のQ2決算短信で93円から上方修正)。J-Quantsは2026-08-07開示(Q1)時点の93円のままで、2026-11-13のQ2上方修正が未反映(追加時点で判明)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
-        "reason": "業種：銀行業",
+        "reason": "業種：銀行業・利益比較的安定・減配なし・増配基調",
         "target1_pct": 3.68,
         "target2_pct": 3.82,
         "target3_pct": 4.1,
-        "buy1_price": 2527,
-        "buy2_price": 2435,
-        "buy3_price": 2268,
+        "buy1_price": 2690,
+        "buy2_price": 2592,
+        "buy3_price": 2415,
         "buy_status": "監視",
         "sample_daily": 732,
         "sample_annual": 10,
         "error": null
       },
       "rating": "条件付き監視",
-      "comment": "PERは基準未達。 ROEは基準未達。 ROAは基準未達。 EPS10期赤字なしは初期10期データの補完が必要。 今期EPSが9期前の2倍以上は初期10期データの補完が必要。",
+      "comment": "PERは基準未達。 ROEは基準未達。 ROAは基準未達。 今期EPSが9期前の2倍以上は一過性か構造的か確認。 BPS10期連続増加は自社株買い等の影響も確認。",
       "priority_score": {
-        "growth_score": null,
-        "income_score": null,
-        "total_score": null,
+        "growth_score": 0,
+        "income_score": 2,
+        "total_score": 2,
         "payout_ratio_pct": 50.3,
-        "dividend_cagr_pct": null,
-        "dividend_years_to_double": null,
+        "dividend_cagr_pct": 4.45,
+        "dividend_years_to_double": 15.9,
         "growth_detail": [],
-        "income_detail": [],
+        "income_detail": [
+          "減配0回",
+          "無配0期"
+        ],
         "dividend_quality_badges": []
       },
       "expected_irr": {
-        "expected_irr_pct": null,
-        "dividend_return_pct": null,
-        "capital_return_pct": null,
-        "dividend_yield_component_pct": null,
-        "dividend_growth_component_pct": null,
-        "eps_growth_component_pct": null,
-        "valuation_reversion_component_pct": null
+        "expected_irr_pct": 12.0,
+        "dividend_return_pct": 7.7,
+        "capital_return_pct": 4.3,
+        "dividend_yield_component_pct": 3.29,
+        "dividend_growth_component_pct": 4.45,
+        "eps_growth_component_pct": 6.53,
+        "valuation_reversion_component_pct": -2.23
       },
       "forecast_tendency": {
         "sales": {
@@ -36380,27 +36383,48 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2527,
-        "buy2": 2435,
-        "buy3": 2268,
+        "buy1": 2690,
+        "buy2": 2592,
+        "buy3": 2415,
         "target1_pct": 3.68,
         "target2_pct": 3.82,
         "target3_pct": 4.1,
         "buy3_source": "利回り③",
-        "forecast_dividend_basis": 93.0,
+        "forecast_dividend_basis": 99.0,
         "price_at_lock": 3009.0,
         "large_increase_warning": false,
         "large_increase_detail": null,
-        "basis_date": "2026-11-28",
-        "reason": "初期設定",
+        "basis_date": "2026-11-13",
+        "reason": "初期設定（EDINET DB確認済みの最新予想配当99円を採用、J-Quants未反映分を補正）",
         "disabled": false,
         "disabled_reason": null,
         "order_warning": false,
         "last_disc_no": 20260806512255,
-        "history": []
+        "history": [
+          {
+            "date": "2026-11-13",
+            "trigger": "初期設定",
+            "from": {
+              "buy1": 2527,
+              "buy2": 2435,
+              "buy3": 2268
+            },
+            "to": {
+              "buy1": 2690,
+              "buy2": 2592,
+              "buy3": 2415
+            }
+          }
+        ]
       },
-      "updated_at": "2026-11-28 15:26",
-      "forecast_dividend_changes": []
+      "updated_at": "2026-11-29 15:01",
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-11-29",
+          "from": 93.0,
+          "to": 99.0
+        }
+      ]
     }
   ],
   "errors": []

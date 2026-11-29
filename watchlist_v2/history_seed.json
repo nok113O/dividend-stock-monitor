@@ -9484,5 +9484,26 @@
       "progressive": false
     },
     "note": "クレジットカード・信販(その他金融業)。EDINET DB get_financials の2017-2026年3月期は全期間splitAdjustmentFactor=1.0(無分割)のためadjusted値=実績値そのまま。10期実績で配当は一度も減配なく連続増加(35→35→45→45→45→55→70→105→120→130円)。2027年3月期の会社予想配当は175円(2026-11-13開示のQ2決算短信)。業種はその他金融業のためsector_master.pyのSTEP1_THRESHOLD_OVERRIDESが適用される(自己資本比率・ROA基準が緩和)。"
+  },
+  "7182": {
+    "history": [
+      {"period": "2017-03-31", "eps": 83.28, "bps": 3142.05, "dividend": 50.0},
+      {"period": "2018-03-31", "eps": 94.09, "bps": 3073.2, "dividend": 50.0},
+      {"period": "2019-03-31", "eps": 71.0, "bps": 3029.61, "dividend": 50.0},
+      {"period": "2020-03-31", "eps": 72.94, "bps": 2398.98, "dividend": 50.0},
+      {"period": "2021-03-31", "eps": 74.72, "bps": 3033.03, "dividend": 50.0},
+      {"period": "2022-03-31", "eps": 94.71, "bps": 2739.6, "dividend": 50.0},
+      {"period": "2023-03-31", "eps": 86.84, "bps": 2621.17, "dividend": 50.0},
+      {"period": "2024-03-31", "eps": 98.43, "bps": 2673.23, "dividend": 51.0},
+      {"period": "2025-03-31", "eps": 114.6, "bps": 2511.18, "dividend": 58.0},
+      {"period": "2026-03-31", "eps": 147.1, "bps": 2586.63, "dividend": 74.0}
+    ],
+    "current_dividend_forecast": 99.0,
+    "dividend_policy": {
+      "doe": false,
+      "doe_target_pct": null,
+      "progressive": false
+    },
+    "note": "銀行業(ゆうちょ銀行)。EDINET DB get_financials の2017-2026年3月期は全期間splitAdjustmentFactor=1.0(無分割)のためadjusted値=実績値そのまま。10期実績でBPSは複数回減少(2018・2019・2020・2022・2023・2025年3月期)しており「BPS10期連続増加」は不合格。配当は減配なく2024年3月期以降は増配基調(50→50→50→50→50→50→50→51→58→74円)。2027年3月期の会社予想配当は99円(2026-11-13開示のQ2決算短信で93円から上方修正)。J-Quantsは2026-08-07開示(Q1)時点の93円のままで、2026-11-13のQ2上方修正が未反映(追加時点で判明)。"
   }
 }
