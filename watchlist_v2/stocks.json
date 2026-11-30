@@ -12196,8 +12196,8 @@
         "latest_bps": 4640.23,
         "target_price": 7056.41
       },
-      "forecast_dividend": 150.0,
-      "dividend_yield_pct": 1.893461247159808,
+      "forecast_dividend": 200.0,
+      "dividend_yield_pct": 2.5246149962130775,
       "dividend_override_note": "2019年3月期に大型損失計上でEPSが一時急落(38.07円、黒字は維持)し、2020年3月期に急回復。BPSは有価証券評価等の影響で複数期にわたり増減を繰り返す(単調増加ではない)。2010〜2016年3月期は普通株式配当が0円(優先株配当は別途支給)だったが、直近10期(2017年3月期以降)はいずれも75円以上を維持。2027年3月期の会社予想は150円(2026-07提供資料、四半期内訳2Q75円+4Q75円)。2026-08-09確認：「累進的な一株あたりの増配に加え機動的な自己株取得を実施」と公式方針に明記。DOEは非採用。",
       "target_yield": {
         "cycle_class": "景気敏感株",
@@ -12263,12 +12263,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 4087,
-        "buy2": 3886,
-        "buy3": 3641,
+        "buy1": 5450,
+        "buy2": 5181,
+        "buy3": 4854,
         "buy3_source": "利回り③",
-        "basis_date": "2026-07-30",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-13",
+        "reason": "配当予想の修正(予想配当200円)による買付株価の再計算(手動反映: J-Quants未反映のためEDINET DBで確認)",
         "target1_pct": 3.67,
         "target2_pct": 3.86,
         "target3_pct": 4.12,
@@ -12387,13 +12387,27 @@
               "buy2": 3886,
               "buy3": 3641
             }
+          },
+          {
+            "date": "2026-11-13",
+            "trigger": "配当予想の修正",
+            "from": {
+              "buy1": 4087,
+              "buy2": 3886,
+              "buy3": 3641
+            },
+            "to": {
+              "buy1": 5450,
+              "buy2": 5181,
+              "buy3": 4854
+            }
           }
         ],
         "last_disc_no": 20260729501468,
-        "forecast_dividend_basis": 150.0,
-        "price_at_lock": 7818.0,
-        "large_increase_warning": false,
-        "large_increase_detail": null
+        "forecast_dividend_basis": 200.0,
+        "price_at_lock": 7922.0,
+        "large_increase_warning": true,
+        "large_increase_detail": "150円→200円(+33.3%)"
       },
       "updated_at": "2026-11-30 07:21",
       "forecast_dividend_changes": []
@@ -13825,8 +13839,8 @@
         "latest_bps": 1539.66,
         "target_price": 2278.82
       },
-      "forecast_dividend": 44.0,
-      "dividend_yield_pct": 2.756892230576441,
+      "forecast_dividend": 48.0,
+      "dividend_yield_pct": 3.007518796992481,
       "dividend_override_note": "J-Quants Freeは2026年2月開示(FY2026/3 第3四半期、予想40円)止まりで実績・来期予想が未反映。2026年3月期は実績42円で確定済み、2027年3月期の会社予想も44円(2026-07提供資料、四半期内訳2Q22円+4Q22円)。2026-08-09確認：配当性向30〜40%を目安としつつDOE3%を目安とした中長期的な累進配当を明記。",
       "target_yield": {
         "cycle_class": "景気敏感株",
@@ -13890,12 +13904,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 1226,
-        "buy2": 1164,
-        "buy3": 1117,
+        "buy1": 1337,
+        "buy2": 1270,
+        "buy3": 1218,
         "buy3_source": "利回り③",
-        "basis_date": "2026-07-31",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-05",
+        "reason": "配当予想の修正(予想配当48円)による買付株価の再計算(手動反映: J-Quants未反映のためEDINET DBで確認)",
         "target1_pct": 3.59,
         "target2_pct": 3.78,
         "target3_pct": 3.94,
@@ -14014,11 +14028,25 @@
               "buy2": 1164,
               "buy3": 1117
             }
+          },
+          {
+            "date": "2026-11-05",
+            "trigger": "配当予想の修正",
+            "from": {
+              "buy1": 1226,
+              "buy2": 1164,
+              "buy3": 1117
+            },
+            "to": {
+              "buy1": 1337,
+              "buy2": 1270,
+              "buy3": 1218
+            }
           }
         ],
         "last_disc_no": 20260730503530,
-        "forecast_dividend_basis": 44.0,
-        "price_at_lock": 1722.5,
+        "forecast_dividend_basis": 48.0,
+        "price_at_lock": 1596.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
@@ -26110,8 +26138,8 @@
         "latest_bps": 2855.29,
         "target_price": 4519.47
       },
-      "forecast_dividend": 110.0,
-      "dividend_yield_pct": 2.929427430093209,
+      "forecast_dividend": 118.0,
+      "dividend_yield_pct": 3.1424766977363516,
       "dividend_override_note": "2020年4月1日付で1:2株式分割(基準日2020-03-31、決算期末とほぼ同日)を実施。分割が期またぎではなく決算期境界にきれいに乗っているため、EDINET DBのheuristic_straddleフラグは過度に慎重な判定であり、提示された数値(2017-2020年はfactor2.00で分割後ベースに調整済み、2021年以降は元から分割後ベース)は一貫した基準で信頼できることをWebSearchで確認済み。2020年3月期・2021年3月期の2期連続赤字は、コロナ影響に加え中国子会社(青島福生食品)でのエビ取引の架空計上が発覚し特別損失(2020年3月期に約120億円)を計上したことが主因。同子会社は2021年6月に売却・約53億円の債権放棄で処理済み。配当は2021年3月期に唯一の減配(42円→31.5円、不祥事の影響)、以降5期連続で回復・増配(31.5→46→59→81→94→110円)。配当性向30%以上を基本方針(現状46.2%)。DOE・累進配当の明確な宣言は確認できず。2026-08-28一次スクリーニング：Step1は6/7クリア(PERのみ未達)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
@@ -26172,12 +26200,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2895,
-        "buy2": 2835,
-        "buy3": 2778,
+        "buy1": 3105,
+        "buy2": 3041,
+        "buy3": 2980,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-07",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-12",
+        "reason": "配当予想の修正(予想配当118円)による買付株価の再計算(手動反映: J-Quants未反映のためEDINET DBで確認)",
         "target1_pct": 3.8,
         "target2_pct": 3.88,
         "target3_pct": 3.96,
@@ -26310,11 +26338,25 @@
               "buy2": 2835,
               "buy3": 2778
             }
+          },
+          {
+            "date": "2026-11-12",
+            "trigger": "配当予想の修正",
+            "from": {
+              "buy1": 2895,
+              "buy2": 2835,
+              "buy3": 2778
+            },
+            "to": {
+              "buy1": 3105,
+              "buy2": 3041,
+              "buy3": 2980
+            }
           }
         ],
         "last_disc_no": 20260806512291,
-        "forecast_dividend_basis": 110.0,
-        "price_at_lock": 3155.0,
+        "forecast_dividend_basis": 118.0,
+        "price_at_lock": 3755.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
