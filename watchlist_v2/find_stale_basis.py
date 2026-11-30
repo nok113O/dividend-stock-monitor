@@ -14,11 +14,19 @@ J-Quants未反映の配当予想修正を検知できる。
 
 使い方:
   python watchlist_v2/find_stale_basis.py [しきい値日数（デフォルト84=12週間）]
+      対象銘柄を抽出(basis_dateが変わらない限り、既に確認済み(.stale_basis_checked.json
+      に記録済み)の銘柄は一覧から除外される)。
+
+  python watchlist_v2/find_stale_basis.py --mark-checked CODE1,CODE2,...
+      EDINET DBで確認済み(配当予想が一致、または手動で引き直し済み)の銘柄コードを
+      その時点のbasis_dateとともに記録する。次回実行時、basis_dateが変わっていない
+      限りこれらは一覧に出てこなくなる。
 
 出力は経過日数の降順。EDINET DBで確認する際のedinet_codeも併記する。
 しきい値超えが多い場合、呼び出し側(Claude自身)は経過日数の多い方から
 1日あたり決まった件数(日次ルーティンでは15件)だけEDINET DBで確認し、
-数日かけてバックログを消化する運用とする。
+数日かけてバックログを消化する運用とする。確認が終わった銘柄は必ず
+--mark-checkedで記録すること(記録しないと翌日も同じ銘柄を再確認してしまう)。
 """
 from __future__ import annotations
 
@@ -29,16 +37,49 @@ from pathlib import Path
 
 STOCKS_FILE = Path(__file__).resolve().parent / "stocks.json"
 EDINET_CODES_FILE = Path(__file__).resolve().parent / "edinet_codes.json"
+CHECKED_STATE_FILE = Path(__file__).resolve().parent / ".stale_basis_checked.json"
+
+
+def load_checked_state() -> dict[str, str]:
+    if not CHECKED_STATE_FILE.exists():
+        return {}
+    return json.loads(CHECKED_STATE_FILE.read_text(encoding="utf-8"))
+
+
+def mark_checked(codes: list[str]) -> None:
+    data = json.loads(STOCKS_FILE.read_text(encoding="utf-8"))
+    stocks = {s["code"]: s for s in data["stocks"]}
+    state = load_checked_state()
+    for code in codes:
+        stock = stocks.get(code)
+        if not stock:
+            print(f"  {code}: stocks.jsonに見つからないためスキップ")
+            continue
+        basis_date = (stock.get("locked_targets") or {}).get("basis_date")
+        if not basis_date:
+            continue
+        state[code] = basis_date
+    CHECKED_STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"確認済みとして記録: {len(codes)}件")
 
 
 def main() -> None:
+    if len(sys.argv) > 1 and sys.argv[1] == "--mark-checked":
+        if len(sys.argv) < 3:
+            print("使い方: python watchlist_v2/find_stale_basis.py --mark-checked CODE1,CODE2,...")
+            sys.exit(1)
+        mark_checked(sys.argv[2].split(","))
+        return
+
     threshold_days = int(sys.argv[1]) if len(sys.argv) > 1 else 84
 
     data = json.loads(STOCKS_FILE.read_text(encoding="utf-8"))
     edinet_codes: dict[str, str] = json.loads(EDINET_CODES_FILE.read_text(encoding="utf-8"))
+    checked_state = load_checked_state()
     today = date.today()
 
     stale = []
+    already_checked_count = 0
     for s in data["stocks"]:
         locked = s.get("locked_targets") or {}
         basis_date = locked.get("basis_date")
@@ -46,19 +87,26 @@ def main() -> None:
             continue
         bd = date.fromisoformat(basis_date)
         days = (today - bd).days
-        if days >= threshold_days:
-            stale.append({
-                "code": s["code"],
-                "name": s["name"],
-                "basis_date": basis_date,
-                "days": days,
-                "forecast_dividend_basis": locked.get("forecast_dividend_basis"),
-                "edinet_code": edinet_codes.get(s["code"]),
-            })
+        if days < threshold_days:
+            continue
+        if checked_state.get(s["code"]) == basis_date:
+            already_checked_count += 1
+            continue
+        stale.append({
+            "code": s["code"],
+            "name": s["name"],
+            "basis_date": basis_date,
+            "days": days,
+            "forecast_dividend_basis": locked.get("forecast_dividend_basis"),
+            "edinet_code": edinet_codes.get(s["code"]),
+        })
 
     stale.sort(key=lambda x: x["days"], reverse=True)
 
-    print(f"基準日から{threshold_days}日以上経過した銘柄: {len(stale)}件")
+    print(
+        f"基準日から{threshold_days}日以上経過した銘柄: {len(stale)}件"
+        f"(確認済みのため除外: {already_checked_count}件)"
+    )
     for x in stale:
         weeks = x["days"] / 7
         print(
