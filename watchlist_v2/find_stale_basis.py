@@ -12,10 +12,21 @@ Notion側の更新を補助シグナルとして使う日次チェック(check_n
 get_earningsで直接最新の予想配当を確認すれば、Notion更新に依存せず
 J-Quants未反映の配当予想修正を検知できる。
 
+また、stocks.json内で「画面に表示される予想配当(forecast_dividend)」と
+「買いラインが実際に計算されているロック済み基準値(locked_targets.
+forecast_dividend_basis)」が食い違っているケースも毎回チェックする(API呼び出し
+不要・ローカル比較のみ)。原因は主に2パターン:
+  (a) history_seed.jsonの手動補正(current_dividend_forecast)が、その後の
+      新規開示によるロック引き直しに追従せず古いまま残っている
+  (b) 手動補正が無い銘柄で、EDINET有報データが取得できなかった日にJ-Quants
+      Free側の遅延値へ表示が巻き戻ってしまう(2026-12-01に4063で発生)
+どちらも「新しい開示を正しく検知できているのに表示だけ古い/間違っている」
+という同じ症状なので、この一括チェックで両方を検出できる。
+
 使い方:
   python watchlist_v2/find_stale_basis.py [しきい値日数（デフォルト84=12週間）]
       対象銘柄を抽出(basis_dateが変わらない限り、既に確認済み(.stale_basis_checked.json
-      に記録済み)の銘柄は一覧から除外される)。
+      に記録済み)の銘柄は一覧から除外される)。表示/ロック基準の不一致も同時に出力。
 
   python watchlist_v2/find_stale_basis.py --mark-checked CODE1,CODE2,...
       EDINET DBで確認済み(配当予想が一致、または手動で引き直し済み)の銘柄コードを
@@ -63,6 +74,28 @@ def mark_checked(codes: list[str]) -> None:
     print(f"確認済みとして記録: {len(codes)}件")
 
 
+def find_display_mismatches() -> list[dict]:
+    """forecast_dividend(表示値)とlocked_targets.forecast_dividend_basis(買いライン
+    の計算基準)の不一致を検出する。API呼び出し不要、stocks.jsonのみで判定できる。"""
+    data = json.loads(STOCKS_FILE.read_text(encoding="utf-8"))
+    mismatches = []
+    for s in data["stocks"]:
+        locked = s.get("locked_targets") or {}
+        basis = locked.get("forecast_dividend_basis")
+        fd = s.get("forecast_dividend")
+        if basis is None or fd is None:
+            continue
+        if float(basis) != float(fd):
+            mismatches.append({
+                "code": s["code"],
+                "name": s["name"],
+                "forecast_dividend": fd,
+                "forecast_dividend_basis": basis,
+                "basis_date": locked.get("basis_date"),
+            })
+    return mismatches
+
+
 def main() -> None:
     if len(sys.argv) > 1 and sys.argv[1] == "--mark-checked":
         if len(sys.argv) < 3:
@@ -70,6 +103,15 @@ def main() -> None:
             sys.exit(1)
         mark_checked(sys.argv[2].split(","))
         return
+
+    mismatches = find_display_mismatches()
+    print(f"表示値とロック済み基準値の不一致: {len(mismatches)}件")
+    for m in mismatches:
+        print(
+            f"  {m['code']} {m['name']}: 表示={m['forecast_dividend']}円"
+            f" ロック済み基準={m['forecast_dividend_basis']}円(基準日{m['basis_date']})"
+        )
+    print()
 
     threshold_days = int(sys.argv[1]) if len(sys.argv) > 1 else 84
 
