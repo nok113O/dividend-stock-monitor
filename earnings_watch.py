@@ -45,6 +45,35 @@ def fetch_calendar(api_key, d_from, d_to, get=requests.get):
     return found
 
 
+LIMIT = 2000
+MAX_CALLS = 40
+
+
+def fetch_range(api_key, d_from, d_to, get=requests.get, _calls=None):
+    """カレンダーを取得。1回の上限(2000件)に達したら期間を半分に割って取り直す(取りこぼし防止)。"""
+    if _calls is None:
+        _calls = [0]
+    _calls[0] += 1
+    rows = fetch_calendar(api_key, d_from, d_to, get=get)
+    if len(rows) < LIMIT or d_from >= d_to or _calls[0] >= MAX_CALLS:
+        if len(rows) >= LIMIT:
+            print(f"earnings: warning calendar truncated {d_from}..{d_to}")
+        return rows
+    a = datetime.strptime(d_from, "%Y-%m-%d")
+    b = datetime.strptime(d_to, "%Y-%m-%d")
+    mid = a + (b - a) // 2
+    left = fetch_range(api_key, d_from, mid.strftime("%Y-%m-%d"), get, _calls)
+    right = fetch_range(api_key, (mid + timedelta(days=1)).strftime("%Y-%m-%d"), d_to, get, _calls)
+    seen, out = set(), []
+    for e in left + right:
+        k = (entry_key(e), entry_date(e))
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(e)
+    return out
+
+
 def _find_list(x, depth=0):
     """応答のどこにあっても、辞書のリスト(カレンダー本体)を探す。"""
     if isinstance(x, list):
@@ -141,7 +170,7 @@ def main():
 
     backfill = bool(a.since.strip())
     d_from = a.since.strip() if backfill else today
-    entries = fetch_calendar(key, d_from, to)
+    entries = fetch_range(key, d_from, to)
     if backfill:
         # 過去日付は「確定済み(confirmed)」の発表だけを対象にする(推定日は未発表の可能性)
         entries = [e for e in entries
