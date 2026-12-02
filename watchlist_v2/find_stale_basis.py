@@ -25,42 +25,66 @@ forecast_dividend_basis)」が食い違っているケースも毎回チェッ�
 
 使い方:
   python watchlist_v2/find_stale_basis.py [しきい値日数（デフォルト84=12週間）]
-      対象銘柄を抽出(basis_dateが変わらない限り、既に確認済み(.stale_basis_checked.json
-      に記録済み)の銘柄は一覧から除外される)。表示/ロック基準の不一致も同時に出力。
+      対象銘柄を抽出。表示/ロック基準の不一致も同時に出力。
 
   python watchlist_v2/find_stale_basis.py --mark-checked CODE1,CODE2,...
       EDINET DBで確認済み(配当予想が一致、または手動で引き直し済み)の銘柄コードを
-      その時点のbasis_dateとともに記録する。次回実行時、basis_dateが変わっていない
-      限りこれらは一覧に出てこなくなる。
+      その時点のbasis_dateと確認日付(checked_at)とともに記録する。
 
 出力は経過日数の降順。EDINET DBで確認する際のedinet_codeも併記する。
 しきい値超えが多い場合、呼び出し側(Claude自身)は経過日数の多い方から
 1日あたり決まった件数(日次ルーティンでは15件)だけEDINET DBで確認し、
 数日かけてバックログを消化する運用とする。確認が終わった銘柄は必ず
 --mark-checkedで記録すること(記録しないと翌日も同じ銘柄を再確認してしまう)。
+
+【再確認の期限切れ(RECHECK_AFTER_DAYS)】
+basis_dateが変わらない限り永久にスキップし続けると、「確認済み」とマーク
+した後にJ-Quantsの開示一覧がまだ新しい開示を認識していない状態で会社側が
+さらに別の開示(増配の修正等)を出した場合、それを二度と検知できない
+(2026-12-01に8316三井住友FGで実際に発生: 2026-07-31時点では確認済みだったが
+2026-11-13の増配修正を見逃していた)。これを防ぐため、--mark-checkedは
+basis_dateに加えて確認日付(checked_at)も記録し、RECHECK_AFTER_DAYS(60日)
+を過ぎたら、basis_dateが変わっていなくても一覧に再度出す(API呼び出しが
+増えるが、見逃しを防ぐためのトレードオフ)。旧形式(文字列のみ)の記録は
+確認日付不明として扱い、次回実行時に必ず再確認対象になる。
 """
 from __future__ import annotations
 
 import json
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 STOCKS_FILE = Path(__file__).resolve().parent / "stocks.json"
 EDINET_CODES_FILE = Path(__file__).resolve().parent / "edinet_codes.json"
 CHECKED_STATE_FILE = Path(__file__).resolve().parent / ".stale_basis_checked.json"
 
+RECHECK_AFTER_DAYS = 60
 
-def load_checked_state() -> dict[str, str]:
+
+def load_checked_state() -> dict[str, dict]:
+    """{code: {"basis_date": ..., "checked_at": ...}} を返す。
+
+    旧形式({code: "YYYY-MM-DD"})はcheck_at不明として扱い、呼び出し側で
+    必ず再確認対象になるようchecked_atを古い日付で補完する。
+    """
     if not CHECKED_STATE_FILE.exists():
         return {}
-    return json.loads(CHECKED_STATE_FILE.read_text(encoding="utf-8"))
+    raw = json.loads(CHECKED_STATE_FILE.read_text(encoding="utf-8"))
+    state = {}
+    for code, value in raw.items():
+        if isinstance(value, str):
+            state[code] = {"basis_date": value, "checked_at": "2000-01-01"}
+        else:
+            state[code] = value
+    return state
 
 
 def mark_checked(codes: list[str]) -> None:
     data = json.loads(STOCKS_FILE.read_text(encoding="utf-8"))
     stocks = {s["code"]: s for s in data["stocks"]}
     state = load_checked_state()
+    today_str = date.today().strftime("%Y-%m-%d")
     for code in codes:
         stock = stocks.get(code)
         if not stock:
@@ -69,7 +93,7 @@ def mark_checked(codes: list[str]) -> None:
         basis_date = (stock.get("locked_targets") or {}).get("basis_date")
         if not basis_date:
             continue
-        state[code] = basis_date
+        state[code] = {"basis_date": basis_date, "checked_at": today_str}
     CHECKED_STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"確認済みとして記録: {len(codes)}件")
 
@@ -131,9 +155,12 @@ def main() -> None:
         days = (today - bd).days
         if days < threshold_days:
             continue
-        if checked_state.get(s["code"]) == basis_date:
-            already_checked_count += 1
-            continue
+        checked = checked_state.get(s["code"])
+        if checked and checked.get("basis_date") == basis_date:
+            checked_at = date.fromisoformat(checked["checked_at"])
+            if today - checked_at < timedelta(days=RECHECK_AFTER_DAYS):
+                already_checked_count += 1
+                continue
         stale.append({
             "code": s["code"],
             "name": s["name"],
