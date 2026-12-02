@@ -86,9 +86,9 @@
         "latest_bps": 1973.31,
         "target_price": 2961.52
       },
-      "forecast_dividend": 96.0,
-      "dividend_yield_pct": 2.9321930360415394,
-      "dividend_override_note": "J-Quants Freeは2026年2月開示(FY2026/3 第3四半期)止まりのため予想74円のまま。2026年3月期は実績86円で確定済み、2027年3月期の会社予想は96円(2026-07提供資料)。2026-08-09確認：「配当性向40%程度、1株配当の安定的・持続的な増加」を基本方針とするが、「累進配当」の明示語・DOE目標は確認できず。",
+      "forecast_dividend": 100.0,
+      "dividend_yield_pct": 3.054367745876603,
+      "dividend_override_note": "J-Quants Freeは2026年2月開示(FY2026/3 第3四半期)止まりのため予想74円のまま。2026年3月期は実績86円で確定済み、2027年3月期の会社予想は96円(2026-07提供資料)。2026-08-09確認：「配当性向40%程度、1株配当の安定的・持続的な増加」を基本方針とするが、「累進配当」の明示語・DOE目標は確認できず。2026-12-02確認：2026-11-13開示（2027年3月期第2四半期決算短信）で100.0円に上方修正(旧96.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：銀行業・配当変動大",
@@ -150,12 +150,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 3019,
-        "buy2": 2945,
-        "buy3": 2581,
+        "buy1": 3145,
+        "buy2": 3067,
+        "buy3": 2688,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-06",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-13",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 3.18,
         "target2_pct": 3.26,
         "target3_pct": 3.72,
@@ -163,12 +163,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2025-04-30",
-            "trigger": "業績予想の修正",
-            "direction": "不明",
-            "note": "買いラインの計算には予想EPSを使用していないためライン据え置き"
-          },
           {
             "date": "2025-05-15",
             "trigger": "決算短信",
@@ -294,16 +288,36 @@
               "buy2": 2945,
               "buy3": 2581
             }
+          },
+          {
+            "date": "2026-11-13",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 3019,
+              "buy2": 2945,
+              "buy3": 2581
+            },
+            "to": {
+              "buy1": 3145,
+              "buy2": 3067,
+              "buy3": 2688
+            }
           }
         ],
         "last_disc_no": 20260805510381,
-        "forecast_dividend_basis": 96.0,
-        "price_at_lock": 3377.0,
+        "forecast_dividend_basis": 100.0,
+        "price_at_lock": 3274.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:07",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-02",
+          "from": 96.0,
+          "to": 100.0
+        }
+      ]
     },
     {
       "code": "9433",
@@ -2169,9 +2183,9 @@
         "latest_bps": 2292.53,
         "target_price": 3535.32
       },
-      "forecast_dividend": 90.0,
-      "dividend_yield_pct": 3.402646502835539,
-      "dividend_override_note": "2023年3月期にEPSが一時的に急落(9.74円、黒字は維持、大型損失計上等の影響とみられる)し、2024年3月期に急回復。実データであり誤記ではない。2027年3月期の会社予想は90円(2026-07提供資料、四半期内訳2Q45円+4Q45円)。2026-08-09確認：中期経営計画2030で「累進配当を基本としつつ配当性向35%以上」と明記。DOEは非採用。",
+      "forecast_dividend": 104.0,
+      "dividend_yield_pct": 3.931947069943289,
+      "dividend_override_note": "2023年3月期にEPSが一時的に急落(9.74円、黒字は維持、大型損失計上等の影響とみられる)し、2024年3月期に急回復。実データであり誤記ではない。2027年3月期の会社予想は90円(2026-07提供資料、四半期内訳2Q45円+4Q45円)。2026-08-09確認：中期経営計画2030で「累進配当を基本としつつ配当性向35%以上」と明記。DOEは非採用。2026-12-01確認：2026-11-09開示（2027年3月期第2四半期決算短信）で104.0円に上方修正(旧90.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：その他金融業・減配なし・増配基調",
@@ -2236,12 +2250,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2381,
-        "buy2": 2296,
-        "buy3": 2148,
+        "buy1": 2751,
+        "buy2": 2653,
+        "buy3": 2482,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-03",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-09",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 3.78,
         "target2_pct": 3.92,
         "target3_pct": 4.19,
@@ -2374,16 +2388,36 @@
               "buy2": 2296,
               "buy3": 2148
             }
+          },
+          {
+            "date": "2026-11-09",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 2381,
+              "buy2": 2296,
+              "buy3": 2148
+            },
+            "to": {
+              "buy1": 2751,
+              "buy2": 2653,
+              "buy3": 2482
+            }
           }
         ],
         "last_disc_no": 20260731505912,
-        "forecast_dividend_basis": 90.0,
-        "price_at_lock": 2526.5,
+        "forecast_dividend_basis": 104.0,
+        "price_at_lock": 2645.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:08",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-01",
+          "from": 90.0,
+          "to": 104.0
+        }
+      ]
     },
     {
       "code": "6785",
@@ -6281,9 +6315,9 @@
         "latest_bps": 3010.3,
         "target_price": 5084.8
       },
-      "forecast_dividend": 140.0,
-      "dividend_yield_pct": 3.371057067180352,
-      "dividend_override_note": "J-Quants Freeは2026年3月期実績(138円)止まりで2027年3月期の会社予想が未反映。2027年3月期の会社予想は140円(2026-07提供資料、四半期内訳2Q68円+4Q72円)。2026-08-09確認：中期経営計画「Value Creation 3000 & 300」で「減配をしない累進配当の継続」を基本方針として明記(18期連続増配・27期連続減配なしの実績)。",
+      "forecast_dividend": 144.0,
+      "dividend_yield_pct": 3.4673729833855047,
+      "dividend_override_note": "J-Quants Freeは2026年3月期実績(138円)止まりで2027年3月期の会社予想が未反映。2027年3月期の会社予想は140円(2026-07提供資料、四半期内訳2Q68円+4Q72円)。2026-08-09確認：中期経営計画「Value Creation 3000 & 300」で「減配をしない累進配当の継続」を基本方針として明記(18期連続増配・27期連続減配なしの実績)。2026-12-02確認：2026-11-13開示（2027年3月期第2四半期決算短信）で144.0円に上方修正(旧140.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：化学・利益比較的安定・減配なし・増配基調",
@@ -6348,12 +6382,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 3655,
-        "buy2": 3571,
-        "buy3": 3491,
+        "buy1": 3760,
+        "buy2": 3673,
+        "buy3": 3591,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-04",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-13",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 3.83,
         "target2_pct": 3.92,
         "target3_pct": 4.01,
@@ -6361,20 +6395,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2024-09-30",
-            "trigger": "配当予想の修正",
-            "from": {
-              "buy1": 3655,
-              "buy2": 3571,
-              "buy3": 3491
-            },
-            "to": {
-              "buy1": 3655,
-              "buy2": 3571,
-              "buy3": 3491
-            }
-          },
           {
             "date": "2024-10-30",
             "trigger": "決算短信",
@@ -6500,16 +6520,36 @@
               "buy2": 3571,
               "buy3": 3491
             }
+          },
+          {
+            "date": "2026-11-13",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 3655,
+              "buy2": 3571,
+              "buy3": 3491
+            },
+            "to": {
+              "buy1": 3760,
+              "buy2": 3673,
+              "buy3": 3591
+            }
           }
         ],
         "last_disc_no": 20260803507441,
-        "forecast_dividend_basis": 140.0,
-        "price_at_lock": 4373.0,
+        "forecast_dividend_basis": 144.0,
+        "price_at_lock": 4153.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:14",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-02",
+          "from": 140.0,
+          "to": 144.0
+        }
+      ]
     },
     {
       "code": "7203",
@@ -13112,9 +13152,9 @@
         "latest_bps": 1261.39,
         "target_price": 2292.86
       },
-      "forecast_dividend": 65.0,
-      "dividend_yield_pct": 2.103559870550162,
-      "dividend_override_note": "3:1の株式分割によりJ-Quantsの開示(EPS/配当とも約3倍のスケール、例:2026年3月期予想DivAnn=164円)と整合しない。この履歴は資料側で分割調整済みの数値に統一しており、2027年3月期の会社予想は65円(2026-07提供資料、四半期内訳2Q35円+4Q30円)。J-Quants側が分割後スケールに切り替わるまでは同様の差異が続く見込み。2026-08-09確認：DOE5%以上を目標、中期経営計画期間中の累進配当継続を明言(総還元性向50%以上)。",
+      "forecast_dividend": 70.0,
+      "dividend_yield_pct": 2.26537216828479,
+      "dividend_override_note": "3:1の株式分割によりJ-Quantsの開示(EPS/配当とも約3倍のスケール、例:2026年3月期予想DivAnn=164円)と整合しない。この履歴は資料側で分割調整済みの数値に統一しており、2027年3月期の会社予想は65円(2026-07提供資料、四半期内訳2Q35円+4Q30円)。J-Quants側が分割後スケールに切り替わるまでは同様の差異が続く見込み。2026-08-09確認：DOE5%以上を目標、中期経営計画期間中の累進配当継続を明言(総還元性向50%以上)。2026-12-02確認：2026-11-10開示（2027年3月期第2四半期決算短信）で70.0円に上方修正(旧65.0円)。",
       "target_yield": {
         "cycle_class": "非景気敏感株",
         "reason": "業種：ガラス･土石製品・減配なし・増配基調",
@@ -13182,12 +13222,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2838,
-        "buy2": 2686,
-        "buy3": 2234,
-        "buy3_source": "利回り③",
-        "basis_date": "2026-08-04",
-        "reason": "決算短信取り込みによる引き直し",
+        "buy1": 3057,
+        "buy2": 2893,
+        "buy3": 2292.86,
+        "buy3_source": "目標株価",
+        "basis_date": "2026-11-10",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 2.29,
         "target2_pct": 2.42,
         "target3_pct": 2.91,
@@ -13320,16 +13360,36 @@
               "buy2": 2686,
               "buy3": 2234
             }
+          },
+          {
+            "date": "2026-11-10",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 2838,
+              "buy2": 2686,
+              "buy3": 2234
+            },
+            "to": {
+              "buy1": 3057,
+              "buy2": 2893,
+              "buy3": 2292.86
+            }
           }
         ],
         "last_disc_no": 20260803506985,
-        "forecast_dividend_basis": 65.0,
-        "price_at_lock": 3474.0,
+        "forecast_dividend_basis": 70.0,
+        "price_at_lock": 3090.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:22",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-02",
+          "from": 65.0,
+          "to": 70.0
+        }
+      ]
     },
     {
       "code": "8001",
@@ -14264,9 +14324,9 @@
         "latest_bps": 5104.06,
         "target_price": 7505.88
       },
-      "forecast_dividend": 47.5,
-      "dividend_yield_pct": 2.7314548591144336,
-      "dividend_override_note": "2026年8月1日予定の株式分割を適用済みの数値(資料注記)。2024年3月期はEPSが一時的に落ち込み(109.16円、黒字は維持)、2025年3月期に急回復。BPSは2020年3月期に一時減少。2027年3月期の会社予想は47.5円(2026-07提供資料、四半期内訳2Q23.75円+4Q23.75円)。2026-08-09確認：「1株配当は累進的とし、修正純利益の50%程度(配当性向40%以上)を目安」と明記(株主還元方針)。DOEは非採用。",
+      "forecast_dividend": 51.0,
+      "dividend_yield_pct": 2.93271995399655,
+      "dividend_override_note": "2026年8月1日予定の株式分割を適用済みの数値(資料注記)。2024年3月期はEPSが一時的に落ち込み(109.16円、黒字は維持)、2025年3月期に急回復。BPSは2020年3月期に一時減少。2027年3月期の会社予想は47.5円(2026-07提供資料、四半期内訳2Q23.75円+4Q23.75円)。2026-08-09確認：「1株配当は累進的とし、修正純利益の50%程度(配当性向40%以上)を目安」と明記(株主還元方針)。DOEは非採用。2026-12-01確認：2026-11-12開示（2027年3月期第2四半期決算短信）で51.0円に上方修正(旧47.5円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：銀行業・減配なし・増配基調",
@@ -14330,12 +14390,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 1196,
-        "buy2": 1159,
-        "buy3": 1051,
+        "buy1": 1285,
+        "buy2": 1244,
+        "buy3": 1128,
         "buy3_source": "利回り③",
-        "basis_date": "2026-07-30",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-12",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 3.97,
         "target2_pct": 4.1,
         "target3_pct": 4.52,
@@ -14460,16 +14520,36 @@
               "buy2": 1159,
               "buy3": 1051
             }
+          },
+          {
+            "date": "2026-11-12",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 1196,
+              "buy2": 1159,
+              "buy3": 1051
+            },
+            "to": {
+              "buy1": 1285,
+              "buy2": 1244,
+              "buy3": 1128
+            }
           }
         ],
         "last_disc_no": 20260728501203,
-        "forecast_dividend_basis": 47.5,
-        "price_at_lock": 1672.0,
+        "forecast_dividend_basis": 51.0,
+        "price_at_lock": 1739.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:24",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-01",
+          "from": 47.5,
+          "to": 51.0
+        }
+      ]
     },
     {
       "code": "1417",
@@ -20131,9 +20211,9 @@
         "latest_bps": 2846.84,
         "target_price": 4649.38
       },
-      "forecast_dividend": 122.0,
-      "dividend_yield_pct": 3.6526946107784433,
-      "dividend_override_note": "決算期は12月。自己資本比率は不動産業のため構造的に低め(約26%、業種特性)。2027年12月期の会社予想配当は122円(2026-07提供資料、四半期内訳2Q61円+4Q61円)。2026-08-09確認：中期経営計画で2027年12月期までに配当性向40%への引き上げを掲げるのみ。DOE目標・累進配当の明確な宣言は確認できず。",
+      "forecast_dividend": 126.0,
+      "dividend_yield_pct": 3.772455089820359,
+      "dividend_override_note": "決算期は12月。自己資本比率は不動産業のため構造的に低め(約26%、業種特性)。2027年12月期の会社予想配当は122円(2026-07提供資料、四半期内訳2Q61円+4Q61円)。2026-08-09確認：中期経営計画で2027年12月期までに配当性向40%への引き上げを掲げるのみ。DOE目標・累進配当の明確な宣言は確認できず。2026-12-02確認：2026-11-12開示（2026年12月期第3四半期決算短信）で126.0円に上方修正(旧122.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：不動産業・配当変動大",
@@ -20198,12 +20278,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 3253,
-        "buy2": 3120,
-        "buy3": 2926,
+        "buy1": 3360,
+        "buy2": 3223,
+        "buy3": 3022,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-06",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-12",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2026年12月期第3四半期決算短信)",
         "target1_pct": 3.75,
         "target2_pct": 3.91,
         "target3_pct": 4.17,
@@ -20211,20 +20291,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2024-11-07",
-            "trigger": "決算短信",
-            "from": {
-              "buy1": 3253,
-              "buy2": 3120,
-              "buy3": 2926
-            },
-            "to": {
-              "buy1": 3253,
-              "buy2": 3120,
-              "buy3": 2926
-            }
-          },
           {
             "date": "2024-12-25",
             "trigger": "業績予想の修正",
@@ -20342,16 +20408,36 @@
               "buy2": 3120,
               "buy3": 2926
             }
+          },
+          {
+            "date": "2026-11-12",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 3253,
+              "buy2": 3120,
+              "buy3": 2926
+            },
+            "to": {
+              "buy1": 3360,
+              "buy2": 3223,
+              "buy3": 3022
+            }
           }
         ],
         "last_disc_no": 20260805510109,
-        "forecast_dividend_basis": 122.0,
-        "price_at_lock": 3188.0,
+        "forecast_dividend_basis": 126.0,
+        "price_at_lock": 3340.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:31",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-02",
+          "from": 122.0,
+          "to": 126.0
+        }
+      ]
     },
     {
       "code": "4732",
@@ -21877,9 +21963,9 @@
         "latest_bps": 1008.46,
         "target_price": 1729.62
       },
-      "forecast_dividend": 85.0,
-      "dividend_yield_pct": 2.4285714285714284,
-      "dividend_override_note": "建設業の好況を受け直近2〜3期でEPS・配当とも急伸。株式分割等の影響とみられる配当スケール差が資料脚注に一部見られるが、開示ベースの系列として一貫性を確認済み。一株配当は減配せず83.33円まで増配を継続。2027年3月期の会社予想配当は85円(2026-07提供資料、四半期内訳2Q42円+4Q43円)。2026-08-09確認：配当性向40%以上・DOE4.8%を下限とする方針(2026年3月期)。累進配当の明確な宣言は確認できず。",
+      "forecast_dividend": 93.0,
+      "dividend_yield_pct": 2.657142857142857,
+      "dividend_override_note": "建設業の好況を受け直近2〜3期でEPS・配当とも急伸。株式分割等の影響とみられる配当スケール差が資料脚注に一部見られるが、開示ベースの系列として一貫性を確認済み。一株配当は減配せず83.33円まで増配を継続。2027年3月期の会社予想配当は85円(2026-07提供資料、四半期内訳2Q42円+4Q43円)。2026-08-09確認：配当性向40%以上・DOE4.8%を下限とする方針(2026年3月期)。累進配当の明確な宣言は確認できず。2026-12-02確認：2026-11-11開示（業績予想及び配当予想の修正（増配）に関するお知らせ）で93.0円に上方修正(旧85.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：建設業・配当変動大",
@@ -21945,12 +22031,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2285,
-        "buy2": 2196,
+        "buy1": 2500,
+        "buy2": 2403,
         "buy3": 1729.62,
         "buy3_source": "目標株価",
-        "basis_date": "2026-08-05",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-11",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 業績予想及び配当予想の修正（増配）に関するお知らせ)",
         "target1_pct": 3.72,
         "target2_pct": 3.87,
         "target3_pct": 4.26,
@@ -21958,20 +22044,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2024-11-08",
-            "trigger": "決算短信",
-            "from": {
-              "buy1": 2285,
-              "buy2": 2196,
-              "buy3": 1729.62
-            },
-            "to": {
-              "buy1": 2285,
-              "buy2": 2196,
-              "buy3": 1729.62
-            }
-          },
           {
             "date": "2025-02-07",
             "trigger": "決算短信",
@@ -22081,16 +22153,36 @@
               "buy2": 2196,
               "buy3": 1729.62
             }
+          },
+          {
+            "date": "2026-11-11",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 2285,
+              "buy2": 2196,
+              "buy3": 1729.62
+            },
+            "to": {
+              "buy1": 2500,
+              "buy2": 2403,
+              "buy3": 1729.62
+            }
           }
         ],
         "last_disc_no": 20260804508639,
-        "forecast_dividend_basis": 85.0,
-        "price_at_lock": 3030.0,
+        "forecast_dividend_basis": 93.0,
+        "price_at_lock": 3500.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:33",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-02",
+          "from": 85.0,
+          "to": 93.0
+        }
+      ]
     },
     {
       "code": "2053",
@@ -23906,9 +23998,9 @@
         "latest_bps": 3038.39,
         "target_price": 4408.96
       },
-      "forecast_dividend": 100.0,
-      "dividend_yield_pct": 2.805049088359046,
-      "dividend_override_note": "9月決算。株式分割なし、EDINET DB値をそのまま採用。10期で減配なし、32円→74円(実績)。2026年9月期の会社予想配当は100円へ大幅増額(2026-08-03開示、+35%)。香料メーカーで食品・飲料向け中心のためディフェンシブ性あり。ROE6.16%・PER18.4倍でStep1は5/7クリア(参考: 一次所感時点)。2026-08-09確認：2026年度からDOE3%以上を基準とする新配当方針に変更。累進配当という言葉自体の公式宣言は確認できず。",
+      "forecast_dividend": 130.0,
+      "dividend_yield_pct": 3.6465638148667603,
+      "dividend_override_note": "9月決算。株式分割なし、EDINET DB値をそのまま採用。10期で減配なし、32円→74円(実績)。2026年9月期の会社予想配当は100円へ大幅増額(2026-08-03開示、+35%)。香料メーカーで食品・飲料向け中心のためディフェンシブ性あり。ROE6.16%・PER18.4倍でStep1は5/7クリア(参考: 一次所感時点)。2026-08-09確認：2026年度からDOE3%以上を基準とする新配当方針に変更。累進配当という言葉自体の公式宣言は確認できず。2026-12-01確認：2026-11-11開示（2026年9月期決算短信(新年度予想)）で130.0円に上方修正(旧100.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：化学・利益比較的安定・減配なし・増配基調",
@@ -23970,12 +24062,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 3690,
-        "buy2": 3497,
-        "buy3": 3333,
+        "buy1": 4797,
+        "buy2": 4545,
+        "buy3": 4333,
         "buy3_source": "利回り③",
-        "basis_date": "2026-08-03",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-11",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2026年9月期決算短信(新年度予想))",
         "target1_pct": 2.71,
         "target2_pct": 2.86,
         "target3_pct": 3.0,
@@ -23983,20 +24075,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2024-08-05",
-            "trigger": "決算短信",
-            "from": {
-              "buy1": 3690,
-              "buy2": 3497,
-              "buy3": 3333
-            },
-            "to": {
-              "buy1": 3690,
-              "buy2": 3497,
-              "buy3": 3333
-            }
-          },
           {
             "date": "2024-11-08",
             "trigger": "決算短信",
@@ -24122,16 +24200,36 @@
               "buy2": 3497,
               "buy3": 3333
             }
+          },
+          {
+            "date": "2026-11-11",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 3690,
+              "buy2": 3497,
+              "buy3": 3333
+            },
+            "to": {
+              "buy1": 4797,
+              "buy2": 4545,
+              "buy3": 4333
+            }
           }
         ],
         "last_disc_no": 20260803506745,
-        "forecast_dividend_basis": 100.0,
-        "price_at_lock": 3295.0,
+        "forecast_dividend_basis": 130.0,
+        "price_at_lock": 3565.0,
         "large_increase_warning": true,
-        "large_increase_detail": "74円→100円(+35.1%)"
+        "large_increase_detail": "100円→130円(+30.0%)"
       },
       "updated_at": "2026-12-01 07:35",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-01",
+          "from": 100.0,
+          "to": 130.0
+        }
+      ]
     },
     {
       "code": "8084",
@@ -26007,9 +26105,9 @@
         "latest_bps": 1738.76,
         "target_price": 3038.13
       },
-      "forecast_dividend": 88.0,
-      "dividend_yield_pct": 3.8955289951305887,
-      "dividend_override_note": "神奈川県地盤の学習塾運営会社。株式分割なし(factor常に1.0)、EDINET DB値をそのまま採用。10期連続増配(30→33→34→38→40→45→46→72→77→85円、減配・無配とも0回)、BPSも10期連続増加で財務健全性は高い(自己資本比率89.7%)。2020年9月期はコロナ影響でEPSが一時的に落ち込む(81.38円、黒字は維持)も配当は減配せず増配を継続。2027年9月期の会社予想配当は88円(2026-07-30開示)。2026-09-12確認：配当性向50%を目安とする方針を掲げているが、DOE・累進配当の明確な宣言は確認できず。2026-09-12一次スクリーニング：Step1は6/7クリア(PERのみ僅かに未達、12.92倍)。EPSは9期前比1.70倍で2倍基準は未達。",
+      "forecast_dividend": 94.0,
+      "dividend_yield_pct": 4.161133244798584,
+      "dividend_override_note": "神奈川県地盤の学習塾運営会社。株式分割なし(factor常に1.0)、EDINET DB値をそのまま採用。10期連続増配(30→33→34→38→40→45→46→72→77→85円、減配・無配とも0回)、BPSも10期連続増加で財務健全性は高い(自己資本比率89.7%)。2020年9月期はコロナ影響でEPSが一時的に落ち込む(81.38円、黒字は維持)も配当は減配せず増配を継続。2027年9月期の会社予想配当は88円(2026-07-30開示)。2026-09-12確認：配当性向50%を目安とする方針を掲げているが、DOE・累進配当の明確な宣言は確認できず。2026-09-12一次スクリーニング：Step1は6/7クリア(PERのみ僅かに未達、12.92倍)。EPSは9期前比1.70倍で2倍基準は未達。2026-12-01確認：2026-10-29開示（2026年9月期決算短信(新年度予想)）で94.0円に上方修正(旧88.0円)。",
       "target_yield": {
         "cycle_class": "非景気敏感株",
         "reason": "業種：サービス業・利益比較的安定・減配なし・増配基調",
@@ -26073,12 +26171,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2217,
-        "buy2": 2071,
-        "buy3": 2000,
+        "buy1": 2368,
+        "buy2": 2212,
+        "buy3": 2136,
         "buy3_source": "利回り③",
-        "basis_date": "2026-07-30",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-10-29",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2026年9月期決算短信(新年度予想))",
         "target1_pct": 3.97,
         "target2_pct": 4.25,
         "target3_pct": 4.4,
@@ -26197,16 +26295,36 @@
               "buy2": 2071,
               "buy3": 2000
             }
+          },
+          {
+            "date": "2026-10-29",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 2217,
+              "buy2": 2071,
+              "buy3": 2000
+            },
+            "to": {
+              "buy1": 2368,
+              "buy2": 2212,
+              "buy3": 2136
+            }
           }
         ],
         "last_disc_no": 20260729502225,
-        "forecast_dividend_basis": 88.0,
+        "forecast_dividend_basis": 94.0,
         "price_at_lock": 2259.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:38",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-01",
+          "from": 88.0,
+          "to": 94.0
+        }
+      ]
     },
     {
       "code": "5076",
@@ -31663,9 +31781,9 @@
         "latest_bps": 1527.83,
         "target_price": 2538.44
       },
-      "forecast_dividend": 52.0,
-      "dividend_yield_pct": 3.7089871611982885,
-      "dividend_override_note": "リース業。2024年3月28日(期末3日前)付で1:5株式分割を実施。EDINET DBが過去の分割係数(5.0)を2024年3月期にも機械的に再適用し、既に新株数ベースだった生値(EPS145.07円・BPS1270.62円)をさらに5で割る二重調整バグが発生していた(adjusted値29.01円/254.12円は誤り)。前後期との連続性から生値を正しい値として採用(2026-10-20検証・補正)。配当(38.4円)は正しい値だった。配当は12.8→14.0→15.6→16.4→18.4→22.0→29.4→38.4→47.0→51.0円と10期連続増配(減配・無配ゼロ)。2026-10-20一次スクリーニング：Step1は6/7クリア(ROA・自己資本比率が僅差)。",
+      "forecast_dividend": 58.0,
+      "dividend_yield_pct": 4.136947218259629,
+      "dividend_override_note": "リース業。2024年3月28日(期末3日前)付で1:5株式分割を実施。EDINET DBが過去の分割係数(5.0)を2024年3月期にも機械的に再適用し、既に新株数ベースだった生値(EPS145.07円・BPS1270.62円)をさらに5で割る二重調整バグが発生していた(adjusted値29.01円/254.12円は誤り)。前後期との連続性から生値を正しい値として採用(2026-10-20検証・補正)。配当(38.4円)は正しい値だった。配当は12.8→14.0→15.6→16.4→18.4→22.0→29.4→38.4→47.0→51.0円と10期連続増配(減配・無配ゼロ)。2026-10-20一次スクリーニング：Step1は6/7クリア(ROA・自己資本比率が僅差)。2026-12-01確認：2026-11-06開示（2027年3月期第2四半期決算短信）で58.0円に上方修正(旧52.0円)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：その他金融業・配当変動大",
@@ -31732,12 +31850,12 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 1247,
-        "buy2": 1185,
-        "buy3": 1153,
+        "buy1": 1391,
+        "buy2": 1321,
+        "buy3": 1286,
         "buy3_source": "利回り③",
-        "basis_date": "2026-07-30",
-        "reason": "決算短信取り込みによる引き直し",
+        "basis_date": "2026-11-06",
+        "reason": "決算短信取り込みによる引き直し(手動確認・EDINET DB: 2027年3月期第2四半期決算短信)",
         "target1_pct": 4.17,
         "target2_pct": 4.39,
         "target3_pct": 4.51,
@@ -31745,20 +31863,6 @@
         "disabled_reason": null,
         "order_warning": false,
         "history": [
-          {
-            "date": "2024-08-06",
-            "trigger": "決算短信",
-            "from": {
-              "buy1": 1247,
-              "buy2": 1185,
-              "buy3": 1153
-            },
-            "to": {
-              "buy1": 1247,
-              "buy2": 1185,
-              "buy3": 1153
-            }
-          },
           {
             "date": "2024-11-06",
             "trigger": "決算短信",
@@ -31884,16 +31988,36 @@
               "buy2": 1185,
               "buy3": 1153
             }
+          },
+          {
+            "date": "2026-11-06",
+            "trigger": "決算短信",
+            "from": {
+              "buy1": 1247,
+              "buy2": 1185,
+              "buy3": 1153
+            },
+            "to": {
+              "buy1": 1391,
+              "buy2": 1321,
+              "buy3": 1286
+            }
           }
         ],
         "last_disc_no": 20260729501649,
-        "forecast_dividend_basis": 52.0,
-        "price_at_lock": 1345.0,
+        "forecast_dividend_basis": 58.0,
+        "price_at_lock": 1402.0,
         "large_increase_warning": false,
         "large_increase_detail": null
       },
       "updated_at": "2026-12-01 07:45",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-01",
+          "from": 52.0,
+          "to": 58.0
+        }
+      ]
     },
     {
       "code": "8935",
