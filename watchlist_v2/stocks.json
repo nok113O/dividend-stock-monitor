@@ -34652,8 +34652,8 @@
         "latest_bps": 2051.94,
         "target_price": 3216.33
       },
-      "forecast_dividend": 54.0,
-      "dividend_yield_pct": 2.936378466557912,
+      "forecast_dividend": 64.0,
+      "dividend_yield_pct": 3.4801522566612286,
       "dividend_override_note": null,
       "target_yield": {
         "cycle_class": "景気敏感株",
@@ -34719,27 +34719,48 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 2000,
-        "buy2": 1901,
-        "buy3": 1818,
+        "buy1": 2370,
+        "buy2": 2254,
+        "buy3": 2155,
         "target1_pct": 2.7,
         "target2_pct": 2.84,
         "target3_pct": 2.97,
         "buy3_source": "利回り③",
-        "forecast_dividend_basis": 54.0,
-        "price_at_lock": 1828.0,
+        "forecast_dividend_basis": 64.0,
+        "price_at_lock": 1839.0,
         "large_increase_warning": false,
         "large_increase_detail": null,
-        "basis_date": "2026-11-01",
-        "reason": "初期設定",
+        "basis_date": "2026-10-27",
+        "reason": "配当予想の修正取り込みによる引き直し(手動確認・EDINET DB: 配当予想の修正（増配）に関するお知らせ)",
         "disabled": false,
         "disabled_reason": null,
         "order_warning": false,
         "last_disc_no": 20260708589616,
-        "history": []
+        "history": [
+          {
+            "date": "2026-10-27",
+            "trigger": "配当予想の修正",
+            "from": {
+              "buy1": 2000,
+              "buy2": 1901,
+              "buy3": 1818
+            },
+            "to": {
+              "buy1": 2370,
+              "buy2": 2254,
+              "buy3": 2155
+            }
+          }
+        ]
       },
       "updated_at": "2026-12-03 07:47",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-03",
+          "from": 54.0,
+          "to": 64.0
+        }
+      ]
     },
     {
       "code": "5331",
