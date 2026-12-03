@@ -3998,9 +3998,9 @@
         "latest_bps": 835.0,
         "target_price": 1420.78
       },
-      "forecast_dividend": 25.5,
-      "dividend_yield_pct": 3.2442748091603053,
-      "dividend_override_note": "決算期は12月。2020年12月期はコロナ影響でEPSが一時的に落ち込み(21.17円、黒字は維持)。2026年12月期の会社予想は25.5円(2026-07提供資料)。2026-08-09確認：DOE・累進配当いずれの公式宣言も確認できず。",
+      "forecast_dividend": 37.5,
+      "dividend_yield_pct": 4.770992366412214,
+      "dividend_override_note": "決算期は12月。2020年12月期はコロナ影響でEPSが一時的に落ち込み(21.17円、黒字は維持)。2026年12月期の会社予想は25.5円(2026-07提供資料)。2026-08-09確認：DOE・累進配当いずれの公式宣言も確認できず。2026-12-03確認：2026-08-10開示の配当予想修正で分割後(2026-07-01、1:2分割)37.5円に修正されていたが、旧基準25.5円のまま更新できていなかった(ユーザー確認済み)。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：不動産業・利益比較的安定・減配なし・増配基調",
@@ -4064,30 +4064,16 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 520,
-        "buy2": 500,
-        "buy3": 490,
+        "buy1": 765,
+        "buy2": 735,
+        "buy3": 721,
         "buy3_source": "利回り③",
         "basis_date": "2026-08-10",
-        "reason": "決算短信取り込みによる引き直し",
+        "reason": "配当予想の修正(分割後37.5円、ユーザー確認済み)による買付株価の再計算",
         "target1_pct": 4.9,
         "target2_pct": 5.1,
         "target3_pct": 5.2,
         "history": [
-          {
-            "date": "2024-08-09",
-            "trigger": "決算短信",
-            "from": {
-              "buy1": 520,
-              "buy2": 500,
-              "buy3": 490
-            },
-            "to": {
-              "buy1": 520,
-              "buy2": 500,
-              "buy3": 490
-            }
-          },
           {
             "date": "2024-11-12",
             "trigger": "決算短信",
@@ -4205,19 +4191,40 @@
               "buy2": 500,
               "buy3": 490
             }
+          },
+          {
+            "date": "2026-12-03",
+            "trigger": "手動補正(分割後の正しい値に修正)",
+            "from": {
+              "buy1": 520,
+              "buy2": 500,
+              "buy3": 490
+            },
+            "to": {
+              "buy1": 765,
+              "buy2": 735,
+              "buy3": 721
+            },
+            "note": "予想配当25.5円(分割前基準の値を保持していた)を37.5円(分割後の正しい通期予想、ユーザー確認済み)に修正"
           }
         ],
         "disabled": false,
         "disabled_reason": null,
         "order_warning": false,
         "last_disc_no": 20260806512200,
-        "forecast_dividend_basis": 25.5,
-        "price_at_lock": 772.0,
-        "large_increase_warning": false,
-        "large_increase_detail": null
+        "forecast_dividend_basis": 37.5,
+        "price_at_lock": 786.0,
+        "large_increase_warning": true,
+        "large_increase_detail": "25.5円→37.5円(+47.1%)"
       },
       "updated_at": "2026-12-03 07:10",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-03",
+          "from": 25.5,
+          "to": 37.5
+        }
+      ]
     },
     {
       "code": "4272",
