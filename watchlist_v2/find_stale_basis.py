@@ -43,24 +43,33 @@ get_earningsのforecastDividendPerShare(素の値)とadjustedForecastDividendPer
 forecastShareBasisで判定する:
   - forecastShareBasis='pre_split'または'indeterminate'(分割効力発生前の開示)
     → 素の値は分割前基準。adjustedForecastDividendPerShare(分割後基準)を採用する。
-  - forecastShareBasisフィールドが無い(=分割が既に効力発生済みで該当なし)
-    → 素の値(forecastDividendPerShare)が既に分割後基準。adjustedForecastDividendPerShareは
-    「分割前基準に逆算した比較用の値」であり、分割後の正しい予想として採用してはならない。
-    (5334日本特殊陶業で2026-12-03に実際に取り違えた: 2026-10-01分割後の開示で
-    adjustedForecastDividendPerShare=119円(=中間配当の分割前基準額と一致)を誤って通期予想
-    として採用していたが、正しい通期予想は素の値59.5円だった。)
+  - forecastShareBasisフィールドが無い(=分割が既に効力発生済みで該当なし)の場合、素の値が
+    既に分割後基準であることが多いが、【下記の例外に該当する場合は素の値だけでは判断できない】。
+    (2026-12-03に5334日本特殊陶業でこの「素の値=正しい」という前提を誤って適用し、
+    実際は下記の例外(分割を跨ぐ期)に該当していたため119→59.5と誤って修正してしまい、
+    2026-12-04に119.0へ再訂正した。詳細は下記の【重要な例外】を参照。)
   - interimDividendPerShare(中間配当)は、記録日が分割効力発生日より前なら分割前基準の
     ままであることがあるため、通期予想(forecastDividendPerShare)と単純に比較しない。
   - 可能な場合は get_events(event_type="dividend_revision,earnings_revision") の
     metadata.dividend_direction(increase/decrease)で、採用しようとしている値の方向性が
     実際の開示の増減方向と整合するか必ず検証する(数値だけで判断しない)。
-  - 【重要な例外・2026-12-04判明】分割を跨ぐ期は、forecastDividendPerShare(素の値)が
-    「年間合計」ではなく「期末配当のみ」を指していることがある(3277サンセイランディック
-    で実際に発生: 期中に分割があると、中間配当(分割前基準の実績)と期末配当(分割後基準の
-    予想)を会社自身が単純合算できず、決算短信の「合計」欄を「―」(空欄)にする。この場合
-    adjustedForecastDividendPerShareの方が「中間÷分割比率＋期末」で計算された、分割後
-    1株あたりの実質合計に相当し、正しい。forecastShareBasisの前後関係だけで機械的に
-    判断せず、疑わしい場合は決算短信本体(pdfUrl)の「配当の状況」欄と脚注を必ず確認する。
+  - 【重要な例外・2026-12-04判明、同日に5334で誤適用を発見して再訂正】分割を跨ぐ期は、
+    forecastDividendPerShare(素の値)が「年間合計」ではなく「期末配当のみ」を指している
+    ことがある(3277サンセイランディックで発見、5334日本特殊陶業・1925大和ハウス工業でも
+    同型を確認: 期中に分割があると、中間配当(分割前基準の実績)と期末配当(分割後基準の
+    予想)を会社自身が単純合算できない。この場合adjustedForecastDividendPerShareの方が
+    「中間÷分割比率＋期末(素の値)」で計算された、分割後1株あたりの実質合計に相当し、正しい。
+    forecastShareBasisが無い(絶対に素の値=正しいと思い込まない)場合でも、分割効力発生日が
+    直近の中間期末日の直後(=期を跨ぐ分割)なら、必ずこのパターンを疑う。
+    【簡易検証法】interimDividendPerShare(中間配当、分割前基準のことが多い)÷分割比率
+    ＋forecastDividendPerShare(素の値)を計算し、adjustedForecastDividendPerShareと一致するか
+    確認する。一致すればadjusted値(=この合計)が正しい年間予想。また、年間合計は必ず
+    「中間配当の分割後換算額」以上でなければならない(年間=中間+期末、期末≧0の恒等式)ので、
+    素の値が中間配当の分割後換算額を下回っていたら、素の値を年間合計として採用するのは
+    理論上あり得ない(5334はこれで発覚: 中間119÷2=59.5分割後換算に対し、素の値も59.5だと
+    期末配当が0円になってしまい不自然)。forecastShareBasisの前後関係だけで機械的に
+    判断せず、疑わしい場合は決算短信本体(pdfUrl)の「配当の状況」欄と脚注、または会社の
+    適時開示・ニュースリリースの「年間配当予想」記載を必ず確認する(Web検索も有効)。
 
 【再確認の期限切れ(RECHECK_AFTER_DAYS)】
 basis_dateが変わらない限り永久にスキップし続けると、「確認済み」とマーク
