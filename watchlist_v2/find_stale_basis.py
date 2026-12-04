@@ -54,6 +54,13 @@ forecastShareBasisで判定する:
   - 可能な場合は get_events(event_type="dividend_revision,earnings_revision") の
     metadata.dividend_direction(increase/decrease)で、採用しようとしている値の方向性が
     実際の開示の増減方向と整合するか必ず検証する(数値だけで判断しない)。
+  - 【重要な例外・2026-12-04判明】分割を跨ぐ期は、forecastDividendPerShare(素の値)が
+    「年間合計」ではなく「期末配当のみ」を指していることがある(3277サンセイランディック
+    で実際に発生: 期中に分割があると、中間配当(分割前基準の実績)と期末配当(分割後基準の
+    予想)を会社自身が単純合算できず、決算短信の「合計」欄を「―」(空欄)にする。この場合
+    adjustedForecastDividendPerShareの方が「中間÷分割比率＋期末」で計算された、分割後
+    1株あたりの実質合計に相当し、正しい。forecastShareBasisの前後関係だけで機械的に
+    判断せず、疑わしい場合は決算短信本体(pdfUrl)の「配当の状況」欄と脚注を必ず確認する。
 
 【再確認の期限切れ(RECHECK_AFTER_DAYS)】
 basis_dateが変わらない限り永久にスキップし続けると、「確認済み」とマーク
