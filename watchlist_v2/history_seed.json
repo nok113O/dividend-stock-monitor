@@ -9108,7 +9108,8 @@
         "dividend": 19.0
       }
     ],
-    "note": "EDINET DB(adjustedEps/adjustedBps/adjustedDividendPerShare、split factor常に1.0)より2017-2024年3月期を補完。J-Quants Freeは2025-2026年3月期のみ保持。"
+    "note": "EDINET DB(adjustedEps/adjustedBps/adjustedDividendPerShare、split factor常に1.0)より2017-2024年3月期を補完。J-Quants Freeは2025-2026年3月期のみ保持。2026-12-08確認：2026-10-28開示「業績予想及び配当予想の修正に関するお知らせ(2026-11-02の第2四半期決算短信でも再確認)」で予想配当34.0円→36.0円に増配されていたが、通常パイプラインに未反映のままだった(ユーザー指摘で発覚)。EDINET DBで確認し手動反映。",
+    "current_dividend_forecast": 36.0
   },
   "4992": {
     "history": [

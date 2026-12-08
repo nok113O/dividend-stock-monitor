@@ -34636,9 +34636,9 @@
         "latest_bps": 913.01,
         "target_price": 1332.84
       },
-      "forecast_dividend": 34.0,
-      "dividend_yield_pct": 4.829545454545454,
-      "dividend_override_note": null,
+      "forecast_dividend": 36.0,
+      "dividend_yield_pct": 5.113636363636364,
+      "dividend_override_note": "EDINET DB(adjustedEps/adjustedBps/adjustedDividendPerShare、split factor常に1.0)より2017-2024年3月期を補完。J-Quants Freeは2025-2026年3月期のみ保持。2026-12-08確認：2026-10-28開示「業績予想及び配当予想の修正に関するお知らせ(2026-11-02の第2四半期決算短信でも再確認)」で予想配当34.0円→36.0円に増配されていたが、通常パイプラインに未反映のままだった(ユーザー指摘で発覚)。EDINET DBで確認し手動反映。",
       "target_yield": {
         "cycle_class": "景気敏感株",
         "reason": "業種：化学・配当変動大",
@@ -34698,27 +34698,48 @@
       "valuation_range": null,
       "equity_ratio_trend": null,
       "locked_targets": {
-        "buy1": 661,
-        "buy2": 642,
-        "buy3": 608,
+        "buy1": 700,
+        "buy2": 679,
+        "buy3": 644,
         "target1_pct": 5.14,
         "target2_pct": 5.3,
         "target3_pct": 5.59,
         "buy3_source": "利回り③",
-        "forecast_dividend_basis": 34.0,
-        "price_at_lock": 722.0,
+        "forecast_dividend_basis": 36.0,
+        "price_at_lock": 704.0,
         "large_increase_warning": false,
         "large_increase_detail": null,
-        "basis_date": "2026-11-01",
-        "reason": "初期設定",
+        "basis_date": "2026-10-28",
+        "reason": "配当予想の修正取り込みによる引き直し(手動確認・EDINET DB: 業績予想及び配当予想の修正に関するお知らせ(2026-11-02の第2四半期決算短信でも再確認)。ユーザー指摘により未反映を発見)",
         "disabled": false,
         "disabled_reason": null,
         "order_warning": false,
         "last_disc_no": 20260723598325,
-        "history": []
+        "history": [
+          {
+            "date": "2026-10-28",
+            "trigger": "配当予想の修正",
+            "from": {
+              "buy1": 661,
+              "buy2": 642,
+              "buy3": 608
+            },
+            "to": {
+              "buy1": 700,
+              "buy2": 679,
+              "buy3": 644
+            }
+          }
+        ]
       },
       "updated_at": "2026-12-08 07:47",
-      "forecast_dividend_changes": []
+      "forecast_dividend_changes": [
+        {
+          "date": "2026-12-08",
+          "from": 34.0,
+          "to": 36.0
+        }
+      ]
     },
     {
       "code": "4992",
