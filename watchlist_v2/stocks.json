@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 07:48",
+  "generated_at": "2026-12-09 14:57",
   "stocks": [
     {
       "code": "8306",
@@ -35682,6 +35682,180 @@
           "to": 99.0
         }
       ]
+    },
+    {
+      "code": "2353",
+      "name": "日本駐車場開発",
+      "industry": "不動産業",
+      "sector": "不動産",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 7,
+      "price": null,
+      "price_date": null,
+      "price_change": null,
+      "price_change_pct": null,
+      "step1": {
+        "overall": "要確認",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": null,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "要確認"
+          },
+          "PBR": {
+            "value": null,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "要確認"
+          },
+          "ROE": {
+            "value": 23.242117071998077,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 9.50765398105353,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": null,
+            "criterion": "3%以上",
+            "judge": "要確認"
+          },
+          "自己資本比率": {
+            "value": 33.2,
+            "criterion": "35%以上",
+            "judge": "×"
+          },
+          "時価総額": {
+            "value": null,
+            "criterion": "100億円以上",
+            "judge": "要確認"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "2.76倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 1回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 105.34,
+        "latest_bps": 65.01,
+        "target_price": 170.35
+      },
+      "forecast_dividend": 10.0,
+      "dividend_yield_pct": null,
+      "dividend_override_note": "2026-12-09追加：EDINET DBより2017-2024年7月期を補完(adjustedEps/adjustedBps/adjustedDividendPerShare、split factor常に1.0)。J-Quants Freeは2025-2026年7月期を保持想定。10期連続増配(2017年3.75円→2026年9.0円)、減配なし。2026-12-04開示の第1四半期決算短信で今期(2027年7月期)予想配当10.0円。ユーザー依頼により追加(2028年の投資開始を見据えて)。Step1定量条件はPER13.4倍(基準12倍以下)・PBR約3.8倍(基準1.3倍以下)でともに不適合、他5条件(ROE24.3%・ROA約9.5%・配当利回り3.66%・自己資本比率40.9%・時価総額約778億円)は適合。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：不動産業・減配なし・増配基調",
+        "target1_pct": 3.23,
+        "target2_pct": 3.37,
+        "target3_pct": 3.52,
+        "buy1_price": 310,
+        "buy2_price": 297,
+        "buy3_price": 284,
+        "buy_status": "要確認",
+        "sample_daily": 729,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PERは取得できず要確認。 PBRは取得できず要確認。 配当利回りは取得できず要確認。 自己資本比率は基準未達。 時価総額は取得できず要確認。",
+      "priority_score": {
+        "growth_score": 2,
+        "income_score": 5,
+        "total_score": 7,
+        "payout_ratio_pct": 49.0,
+        "dividend_cagr_pct": 10.22,
+        "dividend_years_to_double": 7.1,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "10期連続増配を達成/宣言",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": [
+          "10期連続増配"
+        ]
+      },
+      "expected_irr": {
+        "expected_irr_pct": null,
+        "dividend_return_pct": null,
+        "capital_return_pct": null,
+        "dividend_yield_component_pct": null,
+        "dividend_growth_component_pct": null,
+        "eps_growth_component_pct": null,
+        "valuation_reversion_component_pct": null
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "強気",
+          "achievement_avg_pct": 99.8,
+          "latest_forecast_growth_pct": 112.3,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 101.8,
+          "latest_forecast_growth_pct": 103.4,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 310,
+        "buy2": 297,
+        "buy3": 170.35,
+        "target1_pct": 3.23,
+        "target2_pct": 3.37,
+        "target3_pct": 3.52,
+        "buy3_source": "目標株価",
+        "forecast_dividend_basis": 10.0,
+        "price_at_lock": null,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-09",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260910534569,
+        "history": []
+      },
+      "updated_at": "2026-12-09 14:57",
+      "forecast_dividend_changes": []
     }
   ],
   "errors": []
