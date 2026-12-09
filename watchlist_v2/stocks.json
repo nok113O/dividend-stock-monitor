@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 14:57",
+  "generated_at": "2026-12-09 15:01",
   "stocks": [
     {
       "code": "8306",
@@ -35690,24 +35690,24 @@
       "sector": "不動産",
       "cycle": "景気敏感",
       "fiscal_year_end_month": 7,
-      "price": null,
-      "price_date": null,
-      "price_change": null,
-      "price_change_pct": null,
+      "price": 254.0,
+      "price_date": "2026-12-09 15:30",
+      "price_change": 3.0,
+      "price_change_pct": 0.011952192,
       "step1": {
-        "overall": "要確認",
+        "overall": "×",
         "sector_adjusted": false,
         "stock_type_adjusted": false,
         "rows": {
           "PER": {
-            "value": null,
+            "value": 13.194805194805195,
             "criterion": "12倍以下(上限18倍)",
-            "judge": "要確認"
+            "judge": "×"
           },
           "PBR": {
-            "value": null,
+            "value": 3.9070912167358864,
             "criterion": "1.3倍以下(上限1.95倍)",
-            "judge": "要確認"
+            "judge": "×"
           },
           "ROE": {
             "value": 23.242117071998077,
@@ -35720,9 +35720,9 @@
             "judge": "○"
           },
           "配当利回り": {
-            "value": null,
+            "value": 3.937007874015748,
             "criterion": "3%以上",
-            "judge": "要確認"
+            "judge": "○"
           },
           "自己資本比率": {
             "value": 33.2,
@@ -35730,9 +35730,9 @@
             "judge": "×"
           },
           "時価総額": {
-            "value": null,
+            "value": 791.64922442,
             "criterion": "100億円以上",
-            "judge": "要確認"
+            "judge": "○"
           }
         }
       },
@@ -35769,7 +35769,7 @@
         "target_price": 170.35
       },
       "forecast_dividend": 10.0,
-      "dividend_yield_pct": null,
+      "dividend_yield_pct": 3.937007874015748,
       "dividend_override_note": "2026-12-09追加：EDINET DBより2017-2024年7月期を補完(adjustedEps/adjustedBps/adjustedDividendPerShare、split factor常に1.0)。J-Quants Freeは2025-2026年7月期を保持想定。10期連続増配(2017年3.75円→2026年9.0円)、減配なし。2026-12-04開示の第1四半期決算短信で今期(2027年7月期)予想配当10.0円。ユーザー依頼により追加(2028年の投資開始を見据えて)。Step1定量条件はPER13.4倍(基準12倍以下)・PBR約3.8倍(基準1.3倍以下)でともに不適合、他5条件(ROE24.3%・ROA約9.5%・配当利回り3.66%・自己資本比率40.9%・時価総額約778億円)は適合。",
       "target_yield": {
         "cycle_class": "景気敏感株",
@@ -35780,13 +35780,13 @@
         "buy1_price": 310,
         "buy2_price": 297,
         "buy3_price": 284,
-        "buy_status": "要確認",
+        "buy_status": "第3買い（本格購入）",
         "sample_daily": 729,
         "sample_annual": 10,
         "error": null
       },
       "rating": "条件付き監視",
-      "comment": "PERは取得できず要確認。 PBRは取得できず要確認。 配当利回りは取得できず要確認。 自己資本比率は基準未達。 時価総額は取得できず要確認。",
+      "comment": "PERは基準未達。 PBRは基準未達。 自己資本比率は基準未達。 BPS10期連続増加は自社株買い等の影響も確認。",
       "priority_score": {
         "growth_score": 2,
         "income_score": 5,
@@ -35810,13 +35810,13 @@
         ]
       },
       "expected_irr": {
-        "expected_irr_pct": null,
-        "dividend_return_pct": null,
-        "capital_return_pct": null,
-        "dividend_yield_component_pct": null,
-        "dividend_growth_component_pct": null,
-        "eps_growth_component_pct": null,
-        "valuation_reversion_component_pct": null
+        "expected_irr_pct": 12.9,
+        "dividend_return_pct": 14.2,
+        "capital_return_pct": -1.3,
+        "dividend_yield_component_pct": 3.94,
+        "dividend_growth_component_pct": 10.22,
+        "eps_growth_component_pct": 11.92,
+        "valuation_reversion_component_pct": -13.2
       },
       "forecast_tendency": {
         "sales": {
@@ -35843,7 +35843,7 @@
         "target3_pct": 3.52,
         "buy3_source": "目標株価",
         "forecast_dividend_basis": 10.0,
-        "price_at_lock": null,
+        "price_at_lock": 251.0,
         "large_increase_warning": false,
         "large_increase_detail": null,
         "basis_date": "2026-12-09",
@@ -35854,7 +35854,7 @@
         "last_disc_no": 20260910534569,
         "history": []
       },
-      "updated_at": "2026-12-09 14:57",
+      "updated_at": "2026-12-09 15:01",
       "forecast_dividend_changes": []
     }
   ],
