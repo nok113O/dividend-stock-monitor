@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 07:52",
+  "generated_at": "2026-12-12 14:32",
   "stocks": [
     {
       "code": "8306",
@@ -37059,6 +37059,1037 @@
         "history": []
       },
       "updated_at": "2026-12-11 07:52",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "6365",
+      "name": "電業社機械製作所",
+      "industry": "機械",
+      "sector": "機械",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 5440.0,
+      "price_date": "2026-12-11 14:22",
+      "price_change": 0.0,
+      "price_change_pct": 0.0,
+      "step1": {
+        "overall": "○",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 8.854166666666668,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "○"
+          },
+          "PBR": {
+            "value": 0.7364517915137468,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "○"
+          },
+          "ROE": {
+            "value": 8.409712172374979,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 6.793619453392913,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 3.4926470588235294,
+            "criterion": "3%以上",
+            "judge": "○"
+          },
+          "自己資本比率": {
+            "value": 80.80000000000001,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 225.7792576,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "○",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "2.87倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "○",
+            "detail": "減少・欠損 0回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 4027.09,
+        "latest_bps": 7386.77,
+        "target_price": 11413.86
+      },
+      "forecast_dividend": 190.0,
+      "dividend_yield_pct": 3.4926470588235294,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2024年3月期を補完(split factor常に1.0、分割調整なし)。10期連続増配(2017年55円→2026年210円)、減配なし。2026-11-13開示の第2四半期決算短信で今期(2027年3月期)予想配当190.0円。ユーザー依頼により追加。Step1定量条件は7/7クリア(PER9.5倍・PBR0.81倍・ROE8.9%・ROA6.3%・配当利回り3.52%・自己資本比率73.5%・時価総額約248億円)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：機械・利益比較的安定・減配なし・増配基調",
+        "target1_pct": 3.87,
+        "target2_pct": 3.97,
+        "target3_pct": 4.31,
+        "buy1_price": 4910,
+        "buy2_price": 4786,
+        "buy3_price": 4408,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "監視継続",
+      "comment": "全項目で基準を満たしています。",
+      "priority_score": {
+        "growth_score": 2,
+        "income_score": 5,
+        "total_score": 7,
+        "payout_ratio_pct": 33.300000000000004,
+        "dividend_cagr_pct": 16.05,
+        "dividend_years_to_double": 4.7,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "BPS10期連続増加"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "10期連続増配を達成/宣言",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": [
+          "10期連続増配"
+        ]
+      },
+      "expected_irr": {
+        "expected_irr_pct": 43.6,
+        "dividend_return_pct": 19.5,
+        "capital_return_pct": 24.0,
+        "dividend_yield_component_pct": 3.49,
+        "dividend_growth_component_pct": 16.05,
+        "eps_growth_component_pct": 12.45,
+        "valuation_reversion_component_pct": 11.58
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 100.7,
+          "latest_forecast_growth_pct": 96.8,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "強気",
+          "achievement_avg_pct": 118.9,
+          "latest_forecast_growth_pct": 97.5,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 4910,
+        "buy2": 4786,
+        "buy3": 4408,
+        "target1_pct": 3.87,
+        "target2_pct": 3.97,
+        "target3_pct": 4.31,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 190.0,
+        "price_at_lock": 5440.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260805510374,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:28",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "7979",
+      "name": "松風",
+      "industry": "精密機器",
+      "sector": "精密機器",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 2201.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -36.0,
+      "price_change_pct": -0.016092982,
+      "step1": {
+        "overall": "○",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 16.467155469100703,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "×"
+          },
+          "PBR": {
+            "value": 1.535606393592454,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "×"
+          },
+          "ROE": {
+            "value": 9.540822302916716,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 7.837508419668346,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 3.044070876874148,
+            "criterion": "3%以上",
+            "judge": "○"
+          },
+          "自己資本比率": {
+            "value": 82.0,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 784.89070841,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "5.22倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 1回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 683.59,
+        "latest_bps": 1363.94,
+        "target_price": 2047.53
+      },
+      "forecast_dividend": 67.0,
+      "dividend_yield_pct": 3.044070876874148,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2025年3月期を補完(2024年度末に1:2株式分割、adjustedEps/adjustedBps/adjustedDividendPerShareで分割調整済みの値を採用)。2025年3月期はJ-Quants側のDivAnnフィールドが欠損(EPS/BPSはJ-Quantsにあるが配当がNaN)していたためEDINET DB値で補完。2018年3月期は前期と同額(10円、横ばい)で減配ではなく、それ以降は分割調整後2018年10円→2025年49円→2026年60円まで増配、減配なし。2026-11-05開示の第2四半期決算短信で今期(2027年3月期)予想配当67.0円。ユーザー依頼により追加。Step1定量条件は6/7クリア(PER12.2倍のみ僅かに基準未達、PBR1.23倍・ROE10.7%・ROA8.5%・配当利回り3.58%・自己資本比率84.4%・時価総額約596億円はクリア)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：精密機器・配当変動大",
+        "target1_pct": 2.99,
+        "target2_pct": 3.45,
+        "target3_pct": 3.55,
+        "buy1_price": 2241,
+        "buy2_price": 1942,
+        "buy3_price": 1887,
+        "buy_status": "第1買い（打診買い）",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PERは基準未達。 PBRは基準未達。 BPS10期連続増加は自社株買い等の影響も確認。",
+      "priority_score": {
+        "growth_score": 1,
+        "income_score": 4,
+        "total_score": 5,
+        "payout_ratio_pct": 43.7,
+        "dividend_cagr_pct": 22.03,
+        "dividend_years_to_double": 3.5,
+        "growth_detail": [
+          "EPSが9期前の2倍以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": []
+      },
+      "expected_irr": {
+        "expected_irr_pct": 39.4,
+        "dividend_return_pct": 25.1,
+        "capital_return_pct": 14.3,
+        "dividend_yield_component_pct": 3.04,
+        "dividend_growth_component_pct": 22.03,
+        "eps_growth_component_pct": 20.16,
+        "valuation_reversion_component_pct": -5.84
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "強気",
+          "achievement_avg_pct": 97.8,
+          "latest_forecast_growth_pct": 107.4,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 104.0,
+          "latest_forecast_growth_pct": 97.3,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 2241,
+        "buy2": 1942,
+        "buy3": 1887,
+        "target1_pct": 2.99,
+        "target2_pct": 3.45,
+        "target3_pct": 3.55,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 67.0,
+        "price_at_lock": 2201.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260804509000,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:32",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "6332",
+      "name": "月島ホールディングス",
+      "industry": "機械",
+      "sector": "機械",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 2414.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -40.0,
+      "price_change_pct": -0.016299918,
+      "step1": {
+        "overall": "○",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 11.234700051193744,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "○"
+          },
+          "PBR": {
+            "value": 0.9725909839929412,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "○"
+          },
+          "ROE": {
+            "value": 14.824490654697197,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 9.209988834726722,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 3.852526926263463,
+            "criterion": "3%以上",
+            "judge": "○"
+          },
+          "自己資本比率": {
+            "value": 52.6,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 954.9491906,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "○",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "8.37倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "○",
+            "detail": "減少・欠損 0回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 1293.29,
+        "latest_bps": 2482.03,
+        "target_price": 3775.32
+      },
+      "forecast_dividend": 93.0,
+      "dividend_yield_pct": 3.852526926263463,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2024年3月期を補完(split factor常に1.0、分割調整なし)。2018年3月期・2021年3月期は前期と同額(横ばい)で減配ではなく、10期を通じて減配は一度もない(2017年17円→2026年85円)。2026-11-06開示の第2四半期決算短信で今期(2027年3月期)予想配当93.0円。ユーザー依頼により追加。Step1定量条件は7/7クリア(PER6.5倍・PBR1.08倍・ROE14.7%・ROA8.3%・配当利回り3.16%・自己資本比率57.9%・時価総額約1103億円)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：機械・利益変動大・配当変動大",
+        "target1_pct": 3.67,
+        "target2_pct": 3.8,
+        "target3_pct": 4.06,
+        "buy1_price": 2534,
+        "buy2_price": 2447,
+        "buy3_price": 2291,
+        "buy_status": "第2買い（追加買い）",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "監視継続",
+      "comment": "全項目で基準を満たしています。",
+      "priority_score": {
+        "growth_score": 3,
+        "income_score": 4,
+        "total_score": 7,
+        "payout_ratio_pct": 20.599999999999998,
+        "dividend_cagr_pct": 19.58,
+        "dividend_years_to_double": 3.9,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上",
+          "BPS10期連続増加"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": []
+      },
+      "expected_irr": {
+        "expected_irr_pct": 54.7,
+        "dividend_return_pct": 23.4,
+        "capital_return_pct": 31.2,
+        "dividend_yield_component_pct": 3.85,
+        "dividend_growth_component_pct": 19.58,
+        "eps_growth_component_pct": 26.63,
+        "valuation_reversion_component_pct": 4.59
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 103.4,
+          "latest_forecast_growth_pct": 102.0,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 225.5,
+          "latest_forecast_growth_pct": 50.3,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 2534,
+        "buy2": 2447,
+        "buy3": 2291,
+        "target1_pct": 3.67,
+        "target2_pct": 3.8,
+        "target3_pct": 4.06,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 93.0,
+        "price_at_lock": 2414.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260805509749,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:29",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "6101",
+      "name": "ツガミ",
+      "industry": "機械",
+      "sector": "機械",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 3405.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -165.0,
+      "price_change_pct": -0.046218492,
+      "step1": {
+        "overall": "×",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 9.195743761477802,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "○"
+          },
+          "PBR": {
+            "value": 1.9803419797603814,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "×"
+          },
+          "ROE": {
+            "value": 14.305729980948476,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 10.185708984957147,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 3.5829662261380326,
+            "criterion": "3%以上",
+            "judge": "○"
+          },
+          "自己資本比率": {
+            "value": 53.0,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 1583.36637075,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "8.62倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 1回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 1425.11,
+        "latest_bps": 1719.4,
+        "target_price": 3144.51
+      },
+      "forecast_dividend": 122.0,
+      "dividend_yield_pct": 3.5829662261380326,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2024年3月期を補完(split factor常に1.0、分割調整なし)。10期連続増配(2017年16円→2026年85円)、減配なし。2026-11-12開示の第2四半期決算短信で今期(2027年3月期)予想配当122.0円。ユーザー依頼により追加。Step1定量条件は5/7クリア(PBR1.86倍・配当利回り2.66%が基準未達、PER8.9倍・ROE23.4%・ROA10.9%・自己資本比率52.0%・時価総額約1482億円はクリア)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：機械・配当変動大",
+        "target1_pct": 3.7,
+        "target2_pct": 4.02,
+        "target3_pct": 4.16,
+        "buy1_price": 3297,
+        "buy2_price": 3035,
+        "buy3_price": 2933,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PBRは基準未達。 BPS10期連続増加は自社株買い等の影響も確認。",
+      "priority_score": {
+        "growth_score": 2,
+        "income_score": 5,
+        "total_score": 7,
+        "payout_ratio_pct": 23.5,
+        "dividend_cagr_pct": 20.39,
+        "dividend_years_to_double": 3.7,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "10期連続増配を達成/宣言",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": [
+          "10期連続増配"
+        ]
+      },
+      "expected_irr": {
+        "expected_irr_pct": 49.5,
+        "dividend_return_pct": 24.0,
+        "capital_return_pct": 25.5,
+        "dividend_yield_component_pct": 3.58,
+        "dividend_growth_component_pct": 20.39,
+        "eps_growth_component_pct": 27.04,
+        "valuation_reversion_component_pct": -1.55
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "強気",
+          "achievement_avg_pct": 124.2,
+          "latest_forecast_growth_pct": 112.3,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "強気",
+          "achievement_avg_pct": 194.7,
+          "latest_forecast_growth_pct": 101.5,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 3297,
+        "buy2": 3035,
+        "buy3": 2933,
+        "target1_pct": 3.7,
+        "target2_pct": 4.02,
+        "target3_pct": 4.16,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 122.0,
+        "price_at_lock": 3405.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260727500248,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:29",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "6912",
+      "name": "菊水ホールディングス",
+      "industry": "電気機器",
+      "sector": "電気機器",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 2043.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -41.0,
+      "price_change_pct": -0.019673705,
+      "step1": {
+        "overall": "×",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 9.399585921325052,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "○"
+          },
+          "PBR": {
+            "value": 1.0840611701280922,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "○"
+          },
+          "ROE": {
+            "value": 10.189348362991577,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 8.276748971193415,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 2.8879099363680862,
+            "criterion": "3%以上",
+            "judge": "×"
+          },
+          "自己資本比率": {
+            "value": 81.2,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 170.12957877,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "○",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "4.86倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "○",
+            "detail": "減少・欠損 0回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 1回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 968.68,
+        "latest_bps": 1884.58,
+        "target_price": 2853.26
+      },
+      "forecast_dividend": 59.0,
+      "dividend_yield_pct": 2.8879099363680862,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2024年3月期を補完(split factor常に1.0、分割調整なし)。2021年3月期に減配(23円→20円、コロナ影響と見られる)が1回あるが、それ以降は5期連続増配(2022年30円→2026年69円)。2026-10-29開示の第2四半期決算短信で今期(2027年3月期)予想配当59.0円。ユーザー依頼により追加。Step1定量条件は7/7クリア(PER10.1倍・PBR1.04倍・ROE10.8%・ROA8.4%・配当利回り3.53%・自己資本比率82.1%・時価総額約163億円)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：電気機器・配当変動大",
+        "target1_pct": 3.81,
+        "target2_pct": 3.99,
+        "target3_pct": 4.25,
+        "buy1_price": 1549,
+        "buy2_price": 1479,
+        "buy3_price": 1388,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "配当利回りは基準未達。",
+      "priority_score": {
+        "growth_score": 3,
+        "income_score": 3,
+        "total_score": 6,
+        "payout_ratio_pct": 35.699999999999996,
+        "dividend_cagr_pct": 13.54,
+        "dividend_years_to_double": 5.5,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上",
+          "BPS10期連続増加"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "無配0期",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": []
+      },
+      "expected_irr": {
+        "expected_irr_pct": 41.1,
+        "dividend_return_pct": 16.4,
+        "capital_return_pct": 24.7,
+        "dividend_yield_component_pct": 2.89,
+        "dividend_growth_component_pct": 13.54,
+        "eps_growth_component_pct": 19.2,
+        "valuation_reversion_component_pct": 5.47
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 108.8,
+          "latest_forecast_growth_pct": 100.1,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "要確認",
+          "achievement_avg_pct": null,
+          "latest_forecast_growth_pct": null,
+          "periods": 0
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 1549,
+        "buy2": 1479,
+        "buy3": 1388,
+        "target1_pct": 3.81,
+        "target2_pct": 3.99,
+        "target3_pct": 4.25,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 59.0,
+        "price_at_lock": 2043.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260729502327,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:29",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "6036",
+      "name": "ＫｅｅＰｅｒ技研",
+      "industry": "サービス業",
+      "sector": "サービス",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 6,
+      "price": 1810.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -20.0,
+      "price_change_pct": -0.010928961,
+      "step1": {
+        "overall": "×",
+        "sector_adjusted": false,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 5.024986118822876,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "○"
+          },
+          "PBR": {
+            "value": 1.9687394628930681,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "×"
+          },
+          "ROE": {
+            "value": 39.17895575926664,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 29.324900808448433,
+            "criterion": "3%以上(下限1.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 2.7624309392265194,
+            "criterion": "3%以上",
+            "judge": "×"
+          },
+          "自己資本比率": {
+            "value": 74.8,
+            "criterion": "35%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 987.9371776,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "31.27倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 1回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 1回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 840.41,
+        "latest_bps": 919.37,
+        "target_price": 1759.78
+      },
+      "forecast_dividend": 50.0,
+      "dividend_yield_pct": 2.7624309392265194,
+      "dividend_override_note": "2026-12-12追加：EDINET DBより2017-2024年6月期を補完(2018年度末・2020年度末にそれぞれ株式分割、adjustedEps/adjustedBps/adjustedDividendPerShareで分割調整済みの値を採用)。2018年6月期に小幅な減配(分割調整後2.375円→2.25円、-5.3%)が1回あるが、それ以降は分割調整後2.25円→2026年50.0円まで8期連続増配、減配なし。2026-11-16開示の第1四半期決算短信で今期(2027年6月期)予想配当50.0円(前期実績と同額、減配ではない)。ユーザー依頼により追加。Step1定量条件は6/7クリア(PBR2.94倍のみ基準未達、PER7.5倍・ROE45.6%・ROA29.3%・配当利回り3.70%・自己資本比率74.9%・時価総額約737億円はクリア)。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：サービス業・利益変動大・配当変動大",
+        "target1_pct": 2.96,
+        "target2_pct": 3.44,
+        "target3_pct": 3.65,
+        "buy1_price": 1689,
+        "buy2_price": 1453,
+        "buy3_price": 1370,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PBRは基準未達。 配当利回りは基準未達。 BPS10期連続増加は自社株買い等の影響も確認。",
+      "priority_score": {
+        "growth_score": 2,
+        "income_score": 3,
+        "total_score": 5,
+        "payout_ratio_pct": 27.800000000000004,
+        "dividend_cagr_pct": 51.52,
+        "dividend_years_to_double": 1.7,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "無配0期",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": []
+      },
+      "expected_irr": {
+        "expected_irr_pct": 108.1,
+        "dividend_return_pct": 54.3,
+        "capital_return_pct": 53.8,
+        "dividend_yield_component_pct": 2.76,
+        "dividend_growth_component_pct": 51.52,
+        "eps_growth_component_pct": 46.6,
+        "valuation_reversion_component_pct": 7.23
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 98.7,
+          "latest_forecast_growth_pct": 113.2,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 136.5,
+          "latest_forecast_growth_pct": 63.3,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 1689,
+        "buy2": 1453,
+        "buy3": 1370,
+        "target1_pct": 2.96,
+        "target2_pct": 3.44,
+        "target3_pct": 3.65,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 50.0,
+        "price_at_lock": 1810.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-12",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260915536785,
+        "history": []
+      },
+      "updated_at": "2026-12-12 14:30",
       "forecast_dividend_changes": []
     }
   ],
