@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 14:32",
+  "generated_at": "2026-12-13 07:30",
   "stocks": [
     {
       "code": "8306",
@@ -38090,6 +38090,350 @@
         "history": []
       },
       "updated_at": "2026-12-12 14:30",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "8630",
+      "name": "ＳＯＭＰＯホールディングス",
+      "industry": "保険業",
+      "sector": "保険",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 7128.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -147.0,
+      "price_change_pct": -0.020206185,
+      "step1": {
+        "overall": "×",
+        "sector_adjusted": true,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 12.979587377314857,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "×"
+          },
+          "PBR": {
+            "value": 1.2306757321381092,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "○"
+          },
+          "ROE": {
+            "value": 11.80460616549199,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "○"
+          },
+          "ROA": {
+            "value": 3.388441757018267,
+            "criterion": "1%以上(下限0.5%)",
+            "judge": "○"
+          },
+          "配当利回り": {
+            "value": 2.8058361391694726,
+            "criterion": "3%以上",
+            "judge": "×"
+          },
+          "自己資本比率": {
+            "value": 28.1,
+            "criterion": "10%以上",
+            "judge": "○"
+          },
+          "時価総額": {
+            "value": 63377.98395192,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "5.02倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 3回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 2311.49,
+        "latest_bps": 5791.94,
+        "target_price": 8103.43
+      },
+      "forecast_dividend": 200.0,
+      "dividend_yield_pct": 2.8058361391694726,
+      "dividend_override_note": "2026-12-13追加：EDINET DBより2017-2025年3月期を補完(2024年3月期に1:3株式分割、adjustedEps/adjustedBps/adjustedDividendPerShareで分割調整済みの値を採用。2023年3月期のadjustedEpsはEDINET DB側で欠損のため、実績EPS270.64円を分割係数3.0で割った90.21円で補完)。10期連続増配(分割調整後2017年30円→2026年150円)、減配なし。2026-11-19開示の第2四半期決算短信で今期(2027年3月期)予想配当200.0円(純利益予想は前期比-28%)。ユーザー依頼により追加。Step1定量条件は保険業の緩和基準(自己資本比率10%以上・ROA1%以上)で7/7クリア想定(PER8.6倍・PBR1.04倍・ROE13.7%・ROA3.4%・自己資本比率27.8%)。IFRS適用企業。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：保険業・配当変動大",
+        "target1_pct": 3.24,
+        "target2_pct": 3.37,
+        "target3_pct": 3.94,
+        "buy1_price": 6173,
+        "buy2_price": 5935,
+        "buy3_price": 5076,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PERは基準未達。 配当利回りは基準未達。 BPS10期連続増加は自社株買い等の影響も確認。",
+      "priority_score": {
+        "growth_score": 2,
+        "income_score": 5,
+        "total_score": 7,
+        "payout_ratio_pct": 21.4,
+        "dividend_cagr_pct": 19.58,
+        "dividend_years_to_double": 3.9,
+        "growth_detail": [
+          "EPSが9期前の2倍以上",
+          "ROE10%以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "10期連続増配を達成/宣言",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": [
+          "10期連続増配"
+        ]
+      },
+      "expected_irr": {
+        "expected_irr_pct": 41.7,
+        "dividend_return_pct": 22.4,
+        "capital_return_pct": 19.3,
+        "dividend_yield_component_pct": 2.81,
+        "dividend_growth_component_pct": 19.58,
+        "eps_growth_component_pct": 19.63,
+        "valuation_reversion_component_pct": -0.28
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "要確認",
+          "achievement_avg_pct": null,
+          "latest_forecast_growth_pct": null,
+          "periods": 0
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 191.1,
+          "latest_forecast_growth_pct": 76.6,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 6173,
+        "buy2": 5935,
+        "buy3": 5076,
+        "target1_pct": 3.24,
+        "target2_pct": 3.37,
+        "target3_pct": 3.94,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 200.0,
+        "price_at_lock": 7128.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-13",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260813518837,
+        "history": []
+      },
+      "updated_at": "2026-12-13 07:29",
+      "forecast_dividend_changes": []
+    },
+    {
+      "code": "7181",
+      "name": "かんぽ生命保険",
+      "industry": "保険業",
+      "sector": "保険",
+      "cycle": "景気敏感",
+      "fiscal_year_end_month": 3,
+      "price": 1762.0,
+      "price_date": "2026-12-11 15:30",
+      "price_change": -56.0,
+      "price_change_pct": -0.030803079,
+      "step1": {
+        "overall": "×",
+        "sector_adjusted": true,
+        "stock_type_adjusted": false,
+        "rows": {
+          "PER": {
+            "value": 13.517453011123898,
+            "criterion": "12倍以下(上限18倍)",
+            "judge": "×"
+          },
+          "PBR": {
+            "value": 0.45967655675648883,
+            "criterion": "1.3倍以下(上限1.95倍)",
+            "judge": "○"
+          },
+          "ROE": {
+            "value": 3.6196531482027496,
+            "criterion": "7%以上(下限3.5%)",
+            "judge": "×"
+          },
+          "ROA": {
+            "value": 0.2895989924306196,
+            "criterion": "1%以上(下限0.5%)",
+            "judge": "×"
+          },
+          "配当利回り": {
+            "value": 2.9511918274687856,
+            "criterion": "3%以上",
+            "judge": "×"
+          },
+          "自己資本比率": {
+            "value": 8.0,
+            "criterion": "10%以上",
+            "judge": "×"
+          },
+          "時価総額": {
+            "value": 19094.31329116,
+            "criterion": "100億円以上",
+            "judge": "○"
+          }
+        }
+      },
+      "step2": {
+        "overall": "×",
+        "rows": {
+          "EPS10期赤字なし": {
+            "judge": "○",
+            "detail": "赤字 0期"
+          },
+          "今期EPSが9期前の2倍以上": {
+            "judge": "○",
+            "detail": "3.10倍"
+          },
+          "BPS10期連続増加": {
+            "judge": "×",
+            "detail": "減少・欠損 2回"
+          },
+          "10期で減配2回未満": {
+            "judge": "○",
+            "detail": "減配 0回（普通配当ベース）"
+          },
+          "10期で無配なし": {
+            "judge": "○",
+            "detail": "無配・欠損 0期（普通配当ベース）"
+          }
+        },
+        "periods_available": 10,
+        "special_dividend_notes": []
+      },
+      "step3": {
+        "eps_sum": 905.93,
+        "latest_bps": 3833.13,
+        "target_price": 4739.06
+      },
+      "forecast_dividend": 52.0,
+      "dividend_yield_pct": 2.9511918274687856,
+      "dividend_override_note": "2026-12-13追加：EDINET DBより2017-2025年3月期を補完(1:3株式分割をadjustedEps/adjustedBps/adjustedDividendPerShareで反映した値を採用)。減配なし(2021年3月期のみ前期と同額で横ばい、分割調整後2017年20円→2026年41.3円)。2026-11-13開示の第2四半期決算短信で今期(2027年3月期)予想配当52.0円。ユーザー依頼により追加。Step1定量条件は保険業の緩和基準で4/7(PER10.3倍・PBR約0.41倍・配当利回り約3.3%・時価総額約1.7兆円がクリア、ROE4.6%・ROA0.29%・自己資本比率7.1%が未達)。条件付き監視想定。 2026年3月期はJ-Quantsが分割前の配当124円を返し履歴が不整合になるため、分割調整後41.3333円でシードに追加して上書き。",
+      "target_yield": {
+        "cycle_class": "景気敏感株",
+        "reason": "業種：保険業・利益比較的安定・減配なし・増配基調",
+        "target1_pct": 3.47,
+        "target2_pct": 3.72,
+        "target3_pct": 3.92,
+        "buy1_price": 1499,
+        "buy2_price": 1398,
+        "buy3_price": 1327,
+        "buy_status": "監視",
+        "sample_daily": 732,
+        "sample_annual": 10,
+        "error": null
+      },
+      "rating": "条件付き監視",
+      "comment": "PERは基準未達。 ROEは基準未達。 ROAは基準未達。 配当利回りは基準未達。 自己資本比率は基準未達。",
+      "priority_score": {
+        "growth_score": 1,
+        "income_score": 4,
+        "total_score": 5,
+        "payout_ratio_pct": 27.1,
+        "dividend_cagr_pct": 8.4,
+        "dividend_years_to_double": 8.6,
+        "growth_detail": [
+          "EPSが9期前の2倍以上"
+        ],
+        "income_detail": [
+          "配当性向50%以下",
+          "減配0回",
+          "無配0期",
+          "配当CAGR5%以上"
+        ],
+        "dividend_quality_badges": []
+      },
+      "expected_irr": {
+        "expected_irr_pct": 38.1,
+        "dividend_return_pct": 11.4,
+        "capital_return_pct": 26.8,
+        "dividend_yield_component_pct": 2.95,
+        "dividend_growth_component_pct": 8.4,
+        "eps_growth_component_pct": 13.39,
+        "valuation_reversion_component_pct": 13.37
+      },
+      "forecast_tendency": {
+        "sales": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 99.7,
+          "latest_forecast_growth_pct": 91.2,
+          "periods": 1
+        },
+        "net_income": {
+          "tendency": "弱気",
+          "achievement_avg_pct": 124.1,
+          "latest_forecast_growth_pct": 83.5,
+          "periods": 1
+        }
+      },
+      "valuation_range": null,
+      "equity_ratio_trend": null,
+      "locked_targets": {
+        "buy1": 1499,
+        "buy2": 1398,
+        "buy3": 1327,
+        "target1_pct": 3.47,
+        "target2_pct": 3.72,
+        "target3_pct": 3.92,
+        "buy3_source": "利回り③",
+        "forecast_dividend_basis": 52.0,
+        "price_at_lock": 1762.0,
+        "large_increase_warning": false,
+        "large_increase_detail": null,
+        "basis_date": "2026-12-13",
+        "reason": "初期設定",
+        "disabled": false,
+        "disabled_reason": null,
+        "order_warning": false,
+        "last_disc_no": 20260806513477,
+        "history": []
+      },
+      "updated_at": "2026-12-13 07:30",
       "forecast_dividend_changes": []
     }
   ],
