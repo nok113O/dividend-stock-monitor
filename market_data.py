@@ -53,7 +53,7 @@ def _empty_result() -> dict[str, Any]:
         "dividend_yield": None,
     }
 
-def current_market_data(code: str) -> dict[str, Any]:
+def _quote_summary_data(code: str) -> dict[str, Any]:
     """Yahoo! FinanceのquoteSummaryを直接呼び出して現在値を取得する。
 
     yfinanceパッケージ(curl_cffiでブラウザTLSを偽装する)はTLSを再終端する
@@ -117,4 +117,52 @@ def current_market_data(code: str) -> dict[str, Any]:
                 return result
             if attempt == 1:
                 return result
+    return result
+
+
+def _chart_price(code: str) -> dict[str, Any]:
+    """quoteSummary(crumb認証が必要)が使えない時のため、認証不要のチャートAPIから株価だけ取る。"""
+    result = _empty_result()
+    try:
+        resp = requests.get(
+            f"https://query1.finance.yahoo.com/v8/finance/chart/{code}.T",
+            params={"range": "5d", "interval": "1d"},
+            headers={"User-Agent": _UA},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        chart = resp.json()["chart"]["result"][0]
+        meta = chart["meta"]
+        price = meta.get("regularMarketPrice")
+        market_time = meta.get("regularMarketTime")
+        if price is None or not market_time:
+            return result
+        stamps = chart.get("timestamp") or []
+        closes = chart["indicators"]["quote"][0].get("close") or []
+        bars = [(t, c) for t, c in zip(stamps, closes) if c is not None]
+        day = datetime.fromtimestamp(market_time, tz=_JST).date()
+        # 直近の足が当日分なら前日終値はその1本前、当日分がまだ無ければ直近の足が前日終値。
+        if len(bars) >= 2 and datetime.fromtimestamp(bars[-1][0], tz=_JST).date() == day:
+            prev = bars[-2][1]
+        elif bars and datetime.fromtimestamp(bars[-1][0], tz=_JST).date() != day:
+            prev = bars[-1][1]
+        else:
+            prev = None
+        result.update({
+            "price": float(price),
+            "price_date": datetime.fromtimestamp(market_time, tz=_JST).strftime("%Y-%m-%d %H:%M"),
+            "change": float(price) - float(prev) if prev else None,
+            "change_pct": (float(price) - float(prev)) / float(prev) if prev else None,
+        })
+    except (requests.RequestException, KeyError, IndexError, ValueError, TypeError):
+        pass
+    return result
+
+
+def current_market_data(code: str) -> dict[str, Any]:
+    result = _quote_summary_data(code)
+    if result.get("price") is None:
+        chart = _chart_price(code)
+        if chart.get("price") is not None:
+            result.update({k: chart[k] for k in ("price", "price_date", "change", "change_pct")})
     return result
