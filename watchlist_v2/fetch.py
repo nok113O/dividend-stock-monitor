@@ -222,6 +222,11 @@ def fetch_one(
         metrics["ROA"] = float(market["roa"]) * 100
     if metrics.get("時価総額（億円）") is None and market.get("market_cap") is not None:
         metrics["時価総額（億円）"] = float(market["market_cap"]) / 100_000_000
+    if metrics.get("時価総額（億円）") is None and price is not None and fy_latest:
+        # Yahooの時価総額が無い時は、直近の本決算の発行済株式数(自己株式控除後)×株価で補う。
+        fy_shares = num(fy_latest.get("ShOutFY"))
+        if fy_shares:
+            metrics["時価総額（億円）"] = price * max(fy_shares - (num(fy_latest.get("TrShFY")) or 0), 0) / 100_000_000
     if metrics.get("予想年間配当") is None and market.get("dividend_rate") is not None:
         metrics["予想年間配当"] = float(market["dividend_rate"])
     if metrics.get("配当利回り") is None:
