@@ -1,4 +1,5 @@
 from __future__ import annotations
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
 import requests
@@ -14,6 +15,9 @@ _JST = timezone(timedelta(hours=9))
 
 _session: requests.Session | None = None
 _crumb: str | None = None
+# 429(アクセス過多)を受けたら一定時間は問い合わせを止める。止めないと全銘柄分の再試行で制限が長引く。
+_COOLDOWN_SECONDS = 180
+_blocked_until = 0.0
 
 def _session_and_crumb(refresh: bool = False) -> tuple[requests.Session, str]:
     global _session, _crumb
@@ -56,8 +60,11 @@ def current_market_data(code: str) -> dict[str, Any]:
     プロキシ環境下で接続が切れることがあるため、素のrequestsで
     cookie/crumb認証フローを踏んで同じエンドポイントを呼び出している。
     """
+    global _blocked_until
     result = _empty_result()
     symbol = f"{code}.T"
+    if time.time() < _blocked_until:
+        return result
 
     for attempt in range(2):
         try:
@@ -104,7 +111,10 @@ def current_market_data(code: str) -> dict[str, Any]:
                 "dividend_yield": _raw(summary, "dividendYield"),
             })
             return result
-        except requests.RequestException:
+        except requests.RequestException as exc:
+            if getattr(getattr(exc, "response", None), "status_code", None) == 429:
+                _blocked_until = time.time() + _COOLDOWN_SECONDS
+                return result
             if attempt == 1:
                 return result
     return result

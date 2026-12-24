@@ -198,6 +198,11 @@ def fetch_one(
 ) -> dict:
     master = client.master(code)
     market = current_market_data(code)
+    if market.get("price") is None and prev_stock and prev_stock.get("price") is not None:
+        # Yahoo側の取得失敗で価格が空になるのを防ぎ、前回の株価・株価日を保持する(株価日で古さが分かる)。
+        market = {**market, "price": prev_stock["price"], "price_date": prev_stock.get("price_date"),
+                  "change": prev_stock.get("price_change"), "change_pct": prev_stock.get("price_change_pct")}
+        print(f"  {code}: 株価を取得できなかったため前回値({prev_stock.get('price_date')})を保持")
     summaries = client.financial_summary(code)
 
     price = market.get("price")
